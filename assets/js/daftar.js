@@ -109,6 +109,44 @@
     });
   }
 
+  const productParams = new URLSearchParams(window.location.search);
+  const productName = productParams.get('produk');
+  if (productName) {
+    const owner = productParams.get('pemilik');
+    const description = productParams.get('deskripsi');
+    const imagePath = productParams.get('gambar') || '';
+    const whatsappUrl = productParams.get('whatsapp') || '';
+    const isSafeImagePath = /^assets\/images\/[\w.-]+$/.test(imagePath)
+      || /^https:\/\/lh3\.googleusercontent\.com\/[\w./?=&%-]+$/.test(imagePath);
+    const isSafeWhatsappUrl = /^https:\/\/wa\.me\/\d+(?:\?[^\s]*)?$/.test(whatsappUrl);
+    const detailSection = document.getElementById('selectedProductDetail');
+    const productNameElement = document.getElementById('selectedProductName');
+    const productImage = document.getElementById('selectedProductImage');
+    const imageFallback = document.getElementById('selectedProductImageFallback');
+    const whatsappButton = document.getElementById('selectedProductWhatsApp');
+
+    if (!owner || !description || !isSafeImagePath || !isSafeWhatsappUrl
+        || !detailSection || !productNameElement || !productImage || !imageFallback || !whatsappButton) {
+      console.error('Detail produk UMKM tidak dapat ditampilkan karena datanya tidak lengkap atau tidak valid.');
+    } else {
+      productNameElement.textContent = productName;
+      document.getElementById('selectedProductOwner').textContent = owner;
+      document.getElementById('selectedProductDescription').textContent = description;
+      productImage.addEventListener('error', function() {
+        productImage.classList.add('hidden');
+        imageFallback.classList.remove('hidden');
+        imageFallback.classList.add('flex');
+      }, { once: true });
+      productImage.src = imagePath;
+      productImage.alt = 'Foto produk ' + productName;
+      whatsappButton.href = whatsappUrl;
+      Array.from(detailSection.parentElement.children).forEach(function(section) {
+        if (section !== detailSection) section.classList.add('hidden');
+      });
+      detailSection.classList.remove('hidden');
+    }
+  }
+
   // URL parameters check
   const urlParams = new URLSearchParams(window.location.search);
   const padukuhanParam = urlParams.get('padukuhan');

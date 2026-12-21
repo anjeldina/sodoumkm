@@ -147,6 +147,39 @@
 </div>
 </section>
 <!-- Live Results Counter & Grid Container -->
+<section class="hidden w-full py-space-xl" id="selectedProductDetail">
+  <div class="max-w-[1080px] mx-auto px-margin">
+    <a href="daftar-umkm.html" class="inline-flex items-center gap-space-xs text-primary font-label-md text-label-md hover:underline mb-space-md">
+      <span class="material-symbols-outlined text-[18px]">arrow_back</span>
+      Kembali ke Daftar UMKM
+    </a>
+    <article class="grid grid-cols-1 md:grid-cols-2 bg-surface-container-lowest rounded-2xl overflow-hidden shadow-[0_4px_20px_-2px_rgba(27,77,62,0.08)]">
+      <div class="relative h-72 md:min-h-[420px] bg-surface-container">
+        <img class="w-full h-full object-cover" id="selectedProductImage" alt="Foto produk UMKM"/>
+        <div class="hidden absolute inset-0 flex-col items-center justify-center gap-space-sm text-on-surface-variant" id="selectedProductImageFallback">
+          <span class="material-symbols-outlined text-4xl">image_not_supported</span>
+          <p class="font-body-md text-body-md">Foto produk belum tersedia</p>
+        </div>
+      </div>
+      <div class="p-space-lg md:p-space-xl flex flex-col items-start">
+        <span class="inline-flex items-center gap-space-xs px-space-sm py-1 rounded-full bg-primary-container/10 text-primary-container font-label-sm text-label-sm font-semibold">
+          <span class="material-symbols-outlined text-[16px]">storefront</span>
+          Detail Produk UMKM
+        </span>
+        <h1 class="font-headline-lg text-headline-lg font-bold text-primary mt-space-md" id="selectedProductName"></h1>
+        <p class="font-title-md text-title-md font-semibold text-on-surface mt-space-sm">
+          Pemilik usaha: <span id="selectedProductOwner"></span>
+        </p>
+        <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mt-space-md" id="selectedProductDescription"></p>
+        <a class="inline-flex items-center justify-center gap-space-xs w-full sm:w-auto mt-space-lg py-3 px-space-lg rounded-xl bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md transition-colors shadow-sm"
+          id="selectedProductWhatsApp" href="#" target="_blank" rel="noopener noreferrer">
+          <span class="material-symbols-outlined text-[18px]">chat</span>
+          Pesan via WhatsApp
+        </a>
+      </div>
+    </article>
+  </div>
+</section>
 <section class="w-full pb-space-xl">
 <div class="max-w-[1280px] mx-auto px-margin">
 <!-- Status Bar -->

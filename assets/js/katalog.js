@@ -34,6 +34,46 @@ document.addEventListener('DOMContentLoaded', function() {
   let cards = Array.from(document.querySelectorAll('#productGrid .product-card'));
   defaultCardsOrder = cards.slice();
 
+  cards.forEach(function(card) {
+    const cardBody = Array.from(card.children).find(function(child) {
+      return child.querySelector('h3') && child.querySelector('p');
+    });
+    const actionArea = cardBody ? cardBody.lastElementChild : null;
+    const image = card.querySelector('img');
+    const description = card.querySelector('p');
+    const title = card.getAttribute('data-name') || '';
+    const shop = card.getAttribute('data-shop') || '';
+
+    if (!cardBody || !actionArea || !image || !description || !title || !shop) {
+      console.error('Kartu produk tidak memiliki data detail yang diperlukan.', card);
+      return;
+    }
+
+    const contactLink = Array.from(card.querySelectorAll('a[href]')).find(function(link) {
+      return (link.getAttribute('href') || '').startsWith('https://wa.me/');
+    });
+    const message = 'Halo, saya ingin memesan ' + title + ' dari ' + shop + ' melalui Katalog UMKM Sodo.';
+    const whatsappUrl = contactLink
+      ? contactLink.href
+      : 'https://wa.me/6289503400939?text=' + encodeURIComponent(message);
+    const detailParams = new URLSearchParams({
+      produk: title,
+      pemilik: shop,
+      deskripsi: description.textContent.trim(),
+      gambar: image.getAttribute('src') || '',
+      whatsapp: whatsappUrl
+    });
+    const detailLink = document.createElement('a');
+
+    detailLink.className = 'w-full py-2 px-2 rounded-xl bg-surface-container hover:bg-surface-container-high text-on-surface font-label-sm text-label-sm transition-colors text-center';
+    detailLink.href = 'daftar-umkm.html?' + detailParams.toString();
+    detailLink.setAttribute('aria-label', 'Lihat detail ' + title);
+    detailLink.textContent = 'Detail';
+
+    actionArea.className = 'mt-space-md pt-space-xs';
+    actionArea.replaceChildren(detailLink);
+  });
+
   let currentQuery = '';
   let currentPadukuhan = 'all';
   let currentCategory = 'all';
