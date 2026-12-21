@@ -1,513 +1,862 @@
 <!DOCTYPE html>
 
-<html class="scroll-smooth" lang="id"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><title>SODO UMKM DIGITAL</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;1,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><link rel="stylesheet" href="assets/css/custom.css"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-error-container": "#93000a", "inverse-primary": "#9ed1bd", "on-primary-fixed-variant": "#1d4f40", "on-tertiary-container": "#ff993b", "on-tertiary": "#ffffff", "on-secondary-fixed-variant": "#683d0f", "on-primary": "#ffffff", "on-secondary-container": "#7a4b1e", "tertiary": "#4a2500", "secondary-container": "#ffbf87", "secondary-fixed": "#ffdcc1", "inverse-on-surface": "#eaf1ff", "surface-container-high": "#dee9fc", "on-primary-container": "#8abda9", "primary-fixed-dim": "#9ed1bd", "on-error": "#ffffff", "tertiary-fixed-dim": "#ffb77d", "secondary": "#835425", "surface-tint": "#376757", "surface": "#f8f9ff", "primary-fixed": "#baeed9", "inverse-surface": "#27313f", "secondary-fixed-dim": "#f9ba82", "surface-container-low": "#eff4ff", "outline-variant": "#c0c9c3", "surface-bright": "#f8f9ff", "surface-variant": "#d9e3f6", "on-tertiary-fixed": "#2f1500", "surface-container-lowest": "#ffffff", "on-secondary-fixed": "#2e1500", "primary": "#003629", "on-surface": "#121c2a", "surface-dim": "#d0dbed", "on-secondary": "#ffffff", "error-container": "#ffdad6", "on-tertiary-fixed-variant": "#6e3900", "surface-container": "#e6eeff", "surface-container-highest": "#d9e3f6", "primary-container": "#1b4d3e", "outline": "#707974", "on-background": "#121c2a", "on-primary-fixed": "#002117", "background": "#f8f9ff", "error": "#ba1a1a", "on-surface-variant": "#404945", "tertiary-fixed": "#ffdcc3", "tertiary-container": "#6b3700" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "gutter-sm": "1rem", "gutter": "1.5rem", "space-xs": "0.25rem", "margin-mobile": "1rem", "space-lg": "1.5rem", "space-xl": "2.5rem", "space-md": "1rem", "margin": "2rem", "space-sm": "0.5rem" }, "fontFamily": { "headline-lg-mobile": [ "Merriweather" ], "headline-sm": [ "Plus Jakarta Sans" ], "display-hero": [ "Merriweather" ], "title-md": [ "Plus Jakarta Sans" ], "body-md": [ "Plus Jakarta Sans" ], "headline-md": [ "Merriweather" ], "label-md": [ "Plus Jakarta Sans" ], "body-sm": [ "Plus Jakarta Sans" ], "title-lg": [ "Plus Jakarta Sans" ], "headline-lg": [ "Merriweather" ], "body-lg": [ "Plus Jakarta Sans" ], "display-hero-mobile": [ "Merriweather" ], "label-sm": [ "Plus Jakarta Sans" ] }, "fontSize": { "headline-lg-mobile": [ "26px", { "lineHeight": "34px", "letterSpacing": "-0.01em", "fontWeight": "700" } ], "headline-sm": [ "20px", { "lineHeight": "28px", "fontWeight": "600" } ], "display-hero": [ "48px", { "lineHeight": "58px", "letterSpacing": "-0.02em", "fontWeight": "700" } ], "title-md": [ "16px", { "lineHeight": "22px", "fontWeight": "600" } ], "body-md": [ "15px", { "lineHeight": "24px", "fontWeight": "400" } ], "headline-md": [ "24px", { "lineHeight": "32px", "fontWeight": "400" } ], "label-md": [ "14px", { "lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "600" } ], "body-sm": [ "13px", { "lineHeight": "20px", "fontWeight": "400" } ], "title-lg": [ "18px", { "lineHeight": "24px", "fontWeight": "600" } ], "headline-lg": [ "32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" } ], "body-lg": [ "18px", { "lineHeight": "28px", "fontWeight": "400" } ], "display-hero-mobile": [ "32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" } ], "label-sm": [ "12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" } ] } } } };</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]">
-  <div class="h-20 max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4">
-    <a href="index.html" class="flex items-center gap-3 group">
-      <div class="flex items-center gap-1.5">
-        <img alt="Logo Universitas Duta Bangsa Surakarta" class="h-10 w-auto object-contain transition-transform group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8W96sE-4zwgxnGBTgnPz4gY0hpB7genB-zrG49W67QhefUrokkyZh8gfkrgQftN3hfuAJHIxbPg3X79MBGenIfsrcMkuUj4He1oJMiJB3LSioaSoMRefNjoYOv6l6gNf5F4UheXKepEDSXzW1IPD_-L81ujdw6k3TJkSBree2sTRUzhEkTwkNbnepPsB7q3Ya0hrG3qIObEhhD1BO0cy8qgW5aEiO6RUnFrhPzgmd9cWSigneAVbQjQ"/>
-        <img alt="Logo Kalurahan Sodo" class="h-10 w-auto object-contain transition-transform group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsQEVw8BbjlxcukyCCVsnjUT_TFB1vke1mMRw_-S1ACV7-ho26u8fDhWhMmJiv7u1-mSGuBiU05iK9DRqUp0keFJV9h33tfzjIXYSsbkuBNeIO8uh9T98i7ewAlcdkcvHYAEBVpvk6N-TkQiKwZ1SbPvsQruRX1SnaUHKiY4KBIq88M8VFLv8RZnnMy3CZkOOg69cMi0dNN-IxXMw2cZpSDVmINo9b5UVEmpWwa_6nF46lpp4T0ytLsQ"/>
-      </div>
-      <div class="flex flex-col">
-        <span class="font-title-lg text-title-lg font-bold text-primary tracking-tight group-hover:text-primary-container transition-colors">SODO UMKM DIGITAL</span>
-        <span class="font-label-sm text-label-sm text-secondary font-medium tracking-wide uppercase">Kalurahan Sodo • Paliyan</span>
-      </div>
-    </a>
+<html class="scroll-smooth" lang="id">
 
-    <nav class="hidden xl:flex items-center bg-surface-container-low px-1.5 py-1 rounded-full shadow-[0_1px_4px_rgba(0,0,0,0.03)]">
-      <a class="px-space-md py-space-xs transition-colors rounded-full font-title-md text-title-md text-on-surface-variant hover:text-on-surface transition-colors font-title-md text-title-md rounded-full" href="index.html">Beranda</a>
-      <a class="px-space-md py-space-xs transition-colors rounded-full font-title-md text-title-md bg-primary-container text-on-primary font-title-md rounded-full shadow-[0_2px_8px_rgba(27,77,62,0.12)]" href="katalog.html">Katalog UMKM</a>
-      <a class="px-space-md py-space-xs transition-colors rounded-full font-title-md text-title-md text-on-surface-variant hover:text-on-surface transition-colors font-title-md text-title-md rounded-full" href="daftar-umkm.html">Daftar UMKM</a>
-      <a class="px-space-md py-space-xs text-on-surface-variant hover:text-on-surface transition-colors font-title-md text-title-md rounded-full" href="#kontak">Kontak</a>
-    </nav>
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <meta content="web_standard" name="shell-type" />
+  <title>SODO UMKM DIGITAL</title>
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;1,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/custom.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-error-container": "#93000a",
+            "inverse-primary": "#9ed1bd",
+            "on-primary-fixed-variant": "#1d4f40",
+            "on-tertiary-container": "#ff993b",
+            "on-tertiary": "#ffffff",
+            "on-secondary-fixed-variant": "#683d0f",
+            "on-primary": "#ffffff",
+            "on-secondary-container": "#7a4b1e",
+            "tertiary": "#4a2500",
+            "secondary-container": "#ffbf87",
+            "secondary-fixed": "#ffdcc1",
+            "inverse-on-surface": "#eaf1ff",
+            "surface-container-high": "#dee9fc",
+            "on-primary-container": "#8abda9",
+            "primary-fixed-dim": "#9ed1bd",
+            "on-error": "#ffffff",
+            "tertiary-fixed-dim": "#ffb77d",
+            "secondary": "#835425",
+            "surface-tint": "#376757",
+            "surface": "#f8f9ff",
+            "primary-fixed": "#baeed9",
+            "inverse-surface": "#27313f",
+            "secondary-fixed-dim": "#f9ba82",
+            "surface-container-low": "#eff4ff",
+            "outline-variant": "#c0c9c3",
+            "surface-bright": "#f8f9ff",
+            "surface-variant": "#d9e3f6",
+            "on-tertiary-fixed": "#2f1500",
+            "surface-container-lowest": "#ffffff",
+            "on-secondary-fixed": "#2e1500",
+            "primary": "#003629",
+            "on-surface": "#121c2a",
+            "surface-dim": "#d0dbed",
+            "on-secondary": "#ffffff",
+            "error-container": "#ffdad6",
+            "on-tertiary-fixed-variant": "#6e3900",
+            "surface-container": "#e6eeff",
+            "surface-container-highest": "#d9e3f6",
+            "primary-container": "#1b4d3e",
+            "outline": "#707974",
+            "on-background": "#121c2a",
+            "on-primary-fixed": "#002117",
+            "background": "#f8f9ff",
+            "error": "#ba1a1a",
+            "on-surface-variant": "#404945",
+            "tertiary-fixed": "#ffdcc3",
+            "tertiary-container": "#6b3700"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "gutter-sm": "1rem",
+            "gutter": "1.5rem",
+            "space-xs": "0.25rem",
+            "margin-mobile": "1rem",
+            "space-lg": "1.5rem",
+            "space-xl": "2.5rem",
+            "space-md": "1rem",
+            "margin": "2rem",
+            "space-sm": "0.5rem"
+          },
+          "fontFamily": {
+            "headline-lg-mobile": ["Merriweather"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "display-hero": ["Merriweather"],
+            "title-md": ["Plus Jakarta Sans"],
+            "body-md": ["Plus Jakarta Sans"],
+            "headline-md": ["Merriweather"],
+            "label-md": ["Plus Jakarta Sans"],
+            "body-sm": ["Plus Jakarta Sans"],
+            "title-lg": ["Plus Jakarta Sans"],
+            "headline-lg": ["Merriweather"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "display-hero-mobile": ["Merriweather"],
+            "label-sm": ["Plus Jakarta Sans"]
+          },
+          "fontSize": {
+            "headline-lg-mobile": ["26px", {
+              "lineHeight": "34px",
+              "letterSpacing": "-0.01em",
+              "fontWeight": "700"
+            }],
+            "headline-sm": ["20px", {
+              "lineHeight": "28px",
+              "fontWeight": "600"
+            }],
+            "display-hero": ["48px", {
+              "lineHeight": "58px",
+              "letterSpacing": "-0.02em",
+              "fontWeight": "700"
+            }],
+            "title-md": ["16px", {
+              "lineHeight": "22px",
+              "fontWeight": "600"
+            }],
+            "body-md": ["15px", {
+              "lineHeight": "24px",
+              "fontWeight": "400"
+            }],
+            "headline-md": ["24px", {
+              "lineHeight": "32px",
+              "fontWeight": "400"
+            }],
+            "label-md": ["14px", {
+              "lineHeight": "18px",
+              "letterSpacing": "0.01em",
+              "fontWeight": "600"
+            }],
+            "body-sm": ["13px", {
+              "lineHeight": "20px",
+              "fontWeight": "400"
+            }],
+            "title-lg": ["18px", {
+              "lineHeight": "24px",
+              "fontWeight": "600"
+            }],
+            "headline-lg": ["32px", {
+              "lineHeight": "40px",
+              "letterSpacing": "-0.01em",
+              "fontWeight": "700"
+            }],
+            "body-lg": ["18px", {
+              "lineHeight": "28px",
+              "fontWeight": "400"
+            }],
+            "display-hero-mobile": ["32px", {
+              "lineHeight": "40px",
+              "letterSpacing": "-0.01em",
+              "fontWeight": "700"
+            }],
+            "label-sm": ["12px", {
+              "lineHeight": "16px",
+              "letterSpacing": "0.02em",
+              "fontWeight": "600"
+            }]
+          }
+        }
+      }
+    };
+  </script>
+</head>
 
-    <div class="flex items-center gap-2 sm:gap-3">
-      <a aria-label="Pencarian Katalog" href="katalog.html" class="hidden sm:flex items-center justify-center w-10 h-10 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface transition-colors">
-        <span class="material-symbols-outlined text-[20px]">search</span>
+<body class="bg-surface font-body-md text-body-md text-on-surface antialiased">
+  <header class="fixed top-0 left-0 right-0 z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]">
+    <div class="h-20 max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-3 group">
+        <div class="flex items-center gap-1.5">
+          <img alt="Logo Universitas Duta Bangsa Surakarta"
+            class="h-10 w-auto object-contain transition-transform group-hover:scale-105"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8W96sE-4zwgxnGBTgnPz4gY0hpB7genB-zrG49W67QhefUrokkyZh8gfkrgQftN3hfuAJHIxbPg3X79MBGenIfsrcMkuUj4He1oJMiJB3LSioaSoMRefNjoYOv6l6gNf5F4UheXKepEDSXzW1IPD_-L81ujdw6k3TJkSBree2sTRUzhEkTwkNbnepPsB7q3Ya0hrG3qIObEhhD1BO0cy8qgW5aEiO6RUnFrhPzgmd9cWSigneAVbQjQ" />
+          <img alt="Logo Kalurahan Sodo" class="h-10 w-auto object-contain transition-transform group-hover:scale-105"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsQEVw8BbjlxcukyCCVsnjUT_TFB1vke1mMRw_-S1ACV7-ho26u8fDhWhMmJiv7u1-mSGuBiU05iK9DRqUp0keFJV9h33tfzjIXYSsbkuBNeIO8uh9T98i7ewAlcdkcvHYAEBVpvk6N-TkQiKwZ1SbPvsQruRX1SnaUHKiY4KBIq88M8VFLv8RZnnMy3CZkOOg69cMi0dNN-IxXMw2cZpSDVmINo9b5UVEmpWwa_6nF46lpp4T0ytLsQ" />
+        </div>
+        <div class="flex flex-col">
+          <span
+            class="font-title-lg text-title-lg font-bold text-primary tracking-tight group-hover:text-primary-container transition-colors">SODO
+            UMKM DIGITAL</span>
+          <span class="font-label-sm text-label-sm text-secondary font-medium tracking-wide uppercase">Kalurahan Sodo •
+            Paliyan</span>
+        </div>
       </a>
-      <a class="hidden lg:flex items-center gap-1.5 px-space-md py-space-xs rounded-full bg-surface-container-low text-primary hover:bg-surface-container-high transition-colors font-label-md text-label-md" href="https://wa.me/6289503400939?text=Halo%20Admin%20SODO%20UMKM%20DIGITAL,%20saya%20ingin%20bertanya" target="_blank" rel="noopener noreferrer">
-        <span class="material-symbols-outlined text-[18px]">chat</span>
-        <span>WhatsApp</span>
-      </a>
-      <a class="hidden sm:inline-flex items-center gap-1.5 bg-primary-container hover:bg-primary text-on-primary px-space-lg py-space-xs rounded-full transition-all duration-200 shadow-[0_2px_12px_rgba(27,77,62,0.18)] hover:shadow-[0_4px_16px_rgba(27,77,62,0.28)] font-label-md text-label-md" href="katalog.html">
-        <span class="material-symbols-outlined text-[18px]">shopping_bag</span>
-        <span>Jelajahi Produk</span>
-      </a>
-      <button id="mobileMenuBtn" aria-label="Menu Utama" class="xl:hidden flex items-center justify-center w-10 h-10 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface transition-colors">
-        <span class="material-symbols-outlined text-[24px]">menu</span>
-      </button>
-    </div>
-  </div>
 
-  <div id="mobileMenu" class="hidden xl:hidden bg-surface-container-lowest border-t border-surface-container px-4 py-4 shadow-xl">
-    <div class="flex flex-col gap-1 max-w-[1280px] mx-auto">
-      <a href="index.html" class="flex items-center gap-3 px-4 py-2.5 rounded-xl transition-colors text-on-surface-variant hover:bg-surface-container-low">
-        <span class="material-symbols-outlined text-[20px]">home</span>
-        <span class="font-title-md">Beranda</span>
-      </a>
-      <a href="katalog.html" class="flex items-center gap-3 px-4 py-2.5 rounded-xl transition-colors bg-primary-container text-on-primary font-semibold">
-        <span class="material-symbols-outlined text-[20px]">shopping_bag</span>
-        <span class="font-title-md">Katalog UMKM</span>
-      </a>
-      <a href="daftar-umkm.html" class="flex items-center gap-3 px-4 py-2.5 rounded-xl transition-colors text-on-surface-variant hover:bg-surface-container-low">
-        <span class="material-symbols-outlined text-[20px]">storefront</span>
-        <span class="font-title-md">Daftar UMKM</span>
-      </a>
-      <a href="#kontak" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-on-surface-variant hover:bg-surface-container-low transition-colors">
-        <span class="material-symbols-outlined text-[20px]">contact_support</span>
-        <span class="font-title-md">Kontak &amp; Informasi</span>
-      </a>
-      <div class="pt-2 mt-1 border-t border-surface-container flex flex-col gap-2">
-        <a href="https://wa.me/6289503400939?text=Halo%20Admin%20SODO%20UMKM%20DIGITAL" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-primary-container text-on-primary font-label-md">
+      <nav
+        class="hidden xl:flex items-center bg-surface-container-low px-1.5 py-1 rounded-full shadow-[0_1px_4px_rgba(0,0,0,0.03)]">
+        <a class="px-space-md py-space-xs transition-colors rounded-full font-title-md text-title-md text-on-surface-variant hover:text-on-surface transition-colors font-title-md text-title-md rounded-full"
+          href="index.html">Beranda</a>
+        <a class="px-space-md py-space-xs transition-colors rounded-full font-title-md text-title-md bg-primary-container text-on-primary font-title-md rounded-full shadow-[0_2px_8px_rgba(27,77,62,0.12)]"
+          href="katalog.html">Katalog UMKM</a>
+        <a class="px-space-md py-space-xs transition-colors rounded-full font-title-md text-title-md text-on-surface-variant hover:text-on-surface transition-colors font-title-md text-title-md rounded-full"
+          href="daftar-umkm.html">Daftar UMKM</a>
+        <a class="px-space-md py-space-xs text-on-surface-variant hover:text-on-surface transition-colors font-title-md text-title-md rounded-full"
+          href="#kontak">Kontak</a>
+      </nav>
+
+      <div class="flex items-center gap-2 sm:gap-3">
+        <a aria-label="Pencarian Katalog" href="katalog.html"
+          class="hidden sm:flex items-center justify-center w-10 h-10 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface transition-colors">
+          <span class="material-symbols-outlined text-[20px]">search</span>
+        </a>
+        <a class="hidden lg:flex items-center gap-1.5 px-space-md py-space-xs rounded-full bg-surface-container-low text-primary hover:bg-surface-container-high transition-colors font-label-md text-label-md"
+          href="https://wa.me/6289503400939?text=Halo%20Admin%20SODO%20UMKM%20DIGITAL,%20saya%20ingin%20bertanya"
+          target="_blank" rel="noopener noreferrer">
           <span class="material-symbols-outlined text-[18px]">chat</span>
-          <span>WhatsApp Pengelola</span>
+          <span>WhatsApp</span>
+        </a>
+        <a class="hidden sm:inline-flex items-center gap-1.5 bg-primary-container hover:bg-primary text-on-primary px-space-lg py-space-xs rounded-full transition-all duration-200 shadow-[0_2px_12px_rgba(27,77,62,0.18)] hover:shadow-[0_4px_16px_rgba(27,77,62,0.28)] font-label-md text-label-md"
+          href="katalog.html">
+          <span class="material-symbols-outlined text-[18px]">shopping_bag</span>
+          <span>Jelajahi Produk</span>
+        </a>
+        <button id="mobileMenuBtn" aria-label="Menu Utama"
+          class="xl:hidden flex items-center justify-center w-10 h-10 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface transition-colors">
+          <span class="material-symbols-outlined text-[24px]">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileMenu"
+      class="hidden xl:hidden bg-surface-container-lowest border-t border-surface-container px-4 py-4 shadow-xl">
+      <div class="flex flex-col gap-1 max-w-[1280px] mx-auto">
+        <a href="index.html"
+          class="flex items-center gap-3 px-4 py-2.5 rounded-xl transition-colors text-on-surface-variant hover:bg-surface-container-low">
+          <span class="material-symbols-outlined text-[20px]">home</span>
+          <span class="font-title-md">Beranda</span>
+        </a>
+        <a href="katalog.html"
+          class="flex items-center gap-3 px-4 py-2.5 rounded-xl transition-colors bg-primary-container text-on-primary font-semibold">
+          <span class="material-symbols-outlined text-[20px]">shopping_bag</span>
+          <span class="font-title-md">Katalog UMKM</span>
+        </a>
+        <a href="daftar-umkm.html"
+          class="flex items-center gap-3 px-4 py-2.5 rounded-xl transition-colors text-on-surface-variant hover:bg-surface-container-low">
+          <span class="material-symbols-outlined text-[20px]">storefront</span>
+          <span class="font-title-md">Daftar UMKM</span>
+        </a>
+        <a href="#kontak"
+          class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-on-surface-variant hover:bg-surface-container-low transition-colors">
+          <span class="material-symbols-outlined text-[20px]">contact_support</span>
+          <span class="font-title-md">Kontak &amp; Informasi</span>
+        </a>
+        <div class="pt-2 mt-1 border-t border-surface-container flex flex-col gap-2">
+          <a href="https://wa.me/6289503400939?text=Halo%20Admin%20SODO%20UMKM%20DIGITAL" target="_blank"
+            rel="noopener noreferrer"
+            class="flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-primary-container text-on-primary font-label-md">
+            <span class="material-symbols-outlined text-[18px]">chat</span>
+            <span>WhatsApp Pengelola</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main class="w-full pt-20 bg-surface min-h-[calc(100vh-80px)]">
+    <div class="flex flex-col w-full">
+      <!-- Top Breadcrumb & Quick Actions Bar -->
+      <section class="w-full bg-surface-container-lowest/70 backdrop-blur-md">
+        <div
+          class="max-w-[1280px] mx-auto px-margin-mobile md:px-margin py-space-md flex flex-wrap items-center justify-between gap-y-space-xs gap-x-space-md text-on-surface-variant">
+          <nav aria-label="Breadcrumb" class="flex items-center flex-wrap gap-space-xs font-body-sm text-body-sm">
+            <a class="hover:text-primary transition-colors flex items-center gap-1" href="index.html">
+              <span class="material-symbols-outlined text-[16px] text-primary">cottage</span>
+              <span>Beranda</span>
+            </a>
+            <span class="text-outline-variant">/</span>
+            <a class="hover:text-primary transition-colors" href="katalog.html">Katalog UMKM</a>
+            <span class="text-outline-variant">/</span>
+            <a class="hover:text-primary transition-colors" href="katalog.html?category=kerajinan">Kerajinan</a>
+            <span class="text-outline-variant">/</span>
+            <span class="text-primary font-medium truncate max-w-[220px] sm:max-w-md">Anyaman Keranjang Besek Bambu
+              Halus Multiguna</span>
+          </nav>
+          <div class="flex items-center gap-space-sm text-on-surface-variant font-label-sm text-label-sm">
+            <span
+              class="inline-flex items-center gap-1.5 px-space-sm py-1 rounded-full bg-surface-container-high text-primary font-semibold">
+              <span class="material-symbols-outlined text-[14px]"
+                style="font-variation-settings: 'FILL' 1;">verified</span>
+              Terverifikasi Kalurahan Sodo
+            </span>
+            <span class="text-outline-variant hidden sm:inline">•</span>
+            <span class="hidden sm:inline text-secondary font-medium">Paliyan, Gunungkidul</span>
+          </div>
+        </div>
+      </section>
+      <!-- Main Product Detail Canvas -->
+      <section class="w-full py-space-lg md:py-space-xl">
+        <div class="max-w-[1280px] mx-auto px-margin-mobile md:px-margin">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg lg:gap-space-xl items-start">
+            <!-- Left Column: Rich Artisan Image Gallery -->
+            <div class="lg:col-span-6 flex flex-col gap-space-md">
+              <!-- Featured Image Frame with Artisan Badge Overlay -->
+              <div
+                class="relative w-full aspect-[4/3] sm:aspect-square bg-surface-container rounded-xl overflow-hidden shadow-md group">
+                <img class="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+                  data-alt="Handcrafted Javanese bamboo woven gift basket besek with neat artisanal natural strips, warm natural morning sunlight illuminating delicate bamboo fibers, displayed on a weathered rustic teak table with dried coconut shells and tropical foliage in a rural workshop in Sodo Gunungkidul, editorial still life product photography."
+                  id="mainProductImage"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuBg5gSCw4-NyF8n19fxKDWLpeAenJabBwseCEj8XGRCfDTx2vtZHQ4oB2bqUThAJNMplJoeq5256HQjUQ7LVtlj0DZKC19pF7WPu8GNXVG9uHfVev62I6lkfbw5tru_FDg2Ye2zDXjInNj-W44RqNCB4n_SAaeeH8eMufnRHylPTOox5uIw02jTgyyTDrifNlumDBRVLUI6qNstG7kpkj8_5BLelRWR_0vRBFICsh4K" />
+                <!-- Contextual Badges -->
+                <div class="absolute top-4 left-4 flex flex-col gap-2 pointer-events-none">
+                  <span
+                    class="inline-flex items-center gap-1.5 px-space-md py-1 rounded-full bg-surface/90 backdrop-blur-md text-primary font-label-sm text-label-sm font-bold shadow-sm">
+                    <span class="material-symbols-outlined text-[16px] text-primary"
+                      style="font-variation-settings: 'FILL' 1;">eco</span>
+                    100% Bambu Alami Sodo
+                  </span>
+                  <span
+                    class="inline-flex items-center gap-1 px-space-sm py-0.5 rounded-full bg-surface-container-highest/90 backdrop-blur-md text-tertiary-container font-label-sm text-label-sm font-medium shadow-sm">
+                    <span class="material-symbols-outlined text-[14px]">handshake</span>
+                    Produk Karya Tangan Asli
+                  </span>
+                </div>
+                <div class="absolute bottom-4 right-4 pointer-events-none">
+                  <span
+                    class="inline-flex items-center gap-1.5 px-space-sm py-1 rounded-lg bg-surface/85 backdrop-blur-md text-on-surface font-label-sm text-label-sm">
+                    <span class="material-symbols-outlined text-[16px]">zoom_in</span>
+                    <span>Ketuk sudut untuk ganti sudut pandang</span>
+                  </span>
+                </div>
+              </div>
+              <!-- Thumbnails Selector -->
+              <div class="grid grid-cols-4 gap-space-sm">
+                <button aria-label="Sudut Tampak Depan"
+                  class="thumb-btn active relative aspect-square rounded-lg overflow-hidden bg-surface-container p-0.5 transition-all outline-none ring-2 ring-primary ring-offset-2"
+                  onclick="changeThumbnail(this, 'Detailed close-up macro of finely sliced yellow-golden bamboo woven strands, clean tight weave pattern, artisanal handicraft texture from Sodo Paliyan craft workshop, soft directional warm ambient lighting')"
+                  type="button">
+                  <img class="w-full h-full object-cover rounded"
+                    data-alt="Detailed close-up macro of finely sliced yellow-golden bamboo woven strands, clean tight weave pattern, artisanal handicraft texture from Sodo Paliyan craft workshop, soft directional warm ambient lighting"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuACPr2RBFDUEZWP2CoK7v9pDvFd2P0tr2clmRhvktPNHQWGbDM7bPNmD9RAXQkaUwDfTCeYxQz6b6SLxeO2h6asxW3b9-nuM1CaDYVHcAn110q5iysBy3nJNa5yLMWqHB0Bsg0LeM9eXP2U4s9c9egpRgU9DML-oGkrOiAEmGPbrnNT4xJW1jgcEgGFjHw1UoBYDjmH5m26j18jSK2XAYJY8r-61Cbd1VorsFKaAttl" />
+                  <span
+                    class="absolute bottom-1 left-1 right-1 text-center bg-inverse-surface/80 text-inverse-on-surface font-label-sm text-[10px] py-0.5 rounded backdrop-blur-sm">Tampak
+                    Depan</span>
+                </button>
+                <button aria-label="Sudut Tampak Atas"
+                  class="thumb-btn relative aspect-square rounded-lg overflow-hidden bg-surface-container p-0.5 transition-all outline-none opacity-70 hover:opacity-100"
+                  onclick="changeThumbnail(this, 'Top down flat-lay view of open handcrafted bamboo besek hamper basket filled with traditional Javanese snacks, eco-friendly food packaging styling, warm aesthetic beige undertones, Gunungkidul culinary culture')"
+                  type="button">
+                  <img class="w-full h-full object-cover rounded"
+                    data-alt="Top down flat-lay view of open handcrafted bamboo besek hamper basket filled with traditional Javanese snacks, eco-friendly food packaging styling, warm aesthetic beige undertones, Gunungkidul culinary culture"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAIuxoA3NkMn8LtiiPNQSDe9CK_fNakCmVjUpIrOnsOL-dtTIrp03xiveuObxAzj40WI_t_gUrEiPAKyRPOJq-4oZoM6g-UkE4g1ILa14NaZd1EkDmwTbSJwYErO4PJBE-24WrIGPMx0HZxv4Eh6xrM0-04WqAUdAP4E1wFaydwsfnPsqNVfsN7bt6FLCQVnie7xn8KFi_yxfw6Jh1NjSRBUkOBgjTS5d3IdsC0C_G" />
+                  <span
+                    class="absolute bottom-1 left-1 right-1 text-center bg-inverse-surface/80 text-inverse-on-surface font-label-sm text-[10px] py-0.5 rounded backdrop-blur-sm">Tampak
+                    Atas</span>
+                </button>
+                <button aria-label="Detail Serat Anyaman"
+                  class="thumb-btn relative aspect-square rounded-lg overflow-hidden bg-surface-container p-0.5 transition-all outline-none opacity-70 hover:opacity-100"
+                  onclick="changeThumbnail(this, 'Extreme macro texture of smooth treated bamboo skin fibers showing moisture-resistant natural finish without synthetic gloss chemical sheen, genuine rural craftsmanship details in Sodo village')"
+                  type="button">
+                  <img class="w-full h-full object-cover rounded"
+                    data-alt="Extreme macro texture of smooth treated bamboo skin fibers showing moisture-resistant natural finish without synthetic gloss chemical sheen, genuine rural craftsmanship details in Sodo village"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkhA1VYBFNdtb351tp5YGHW6OuqUcIZQaIipwBWnMP1KeKuuuoDAMgR5yJxZBQn22Qmzm11LVafEAAaMPlLOx0Iw0i_DDtoyiPBQEQo1NrzpR4jn5vLMfHD_xZjFMjDSJWehew5u_nRR9ffDzmTEbxIIAWifeyDfPzQIsMJToMjFlWfESJQXZPJQiliSaYJijQYfHgTszAIuN2Jou2C14cMFFkEfxGjCvdD1cwSdsQ" />
+                  <span
+                    class="absolute bottom-1 left-1 right-1 text-center bg-inverse-surface/80 text-inverse-on-surface font-label-sm text-[10px] py-0.5 rounded backdrop-blur-sm">Serat
+                    Halus</span>
+                </button>
+                <button aria-label="Set Hampers &amp; Souvenir"
+                  class="thumb-btn relative aspect-square rounded-lg overflow-hidden bg-surface-container p-0.5 transition-all outline-none opacity-70 hover:opacity-100"
+                  onclick="changeThumbnail(this, 'Stack of five natural woven bamboo gift boxes tied with authentic brown jute twine string and dried floral sprig ornament, modern rustic Indonesian wedding souvenir presentation, warm natural lighting')"
+                  type="button">
+                  <img class="w-full h-full object-cover rounded"
+                    data-alt="Stack of five natural woven bamboo gift boxes tied with authentic brown jute twine string and dried floral sprig ornament, modern rustic Indonesian wedding souvenir presentation, warm natural lighting"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhKRUbCPzaYPowZkGlAWmpazu3XF4FGQJrziRTzwFLdEtpl1L53dmYKcgMh7D_WXUdysyPr7vq8-g7UY3kzl1d7580U_-wetYUEYSOI5oUPfkY-W8w64qiyofxzeIw7cWwY8wrYlJw2a27Wlo6JBFOUtyaTdxZqc9tCob4adzlQYLHMdgYO2kAcyDB3Q8qr08YfJ_QVgYBdpsJKoeYuJA-QKEvj9JQJBJsAM9P2xHM" />
+                  <span
+                    class="absolute bottom-1 left-1 right-1 text-center bg-inverse-surface/80 text-inverse-on-surface font-label-sm text-[10px] py-0.5 rounded backdrop-blur-sm">Set
+                    Hampers</span>
+                </button>
+              </div>
+              <!-- Sustainable Craft Micro-Banner -->
+              <div class="p-space-md rounded-xl bg-surface-container-low flex items-start gap-space-md shadow-sm">
+                <div
+                  class="w-10 h-10 rounded-full bg-primary-fixed text-primary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[20px]">forest</span>
+                </div>
+                <div class="flex flex-col gap-0.5">
+                  <h4 class="font-title-md text-title-md text-on-surface font-bold">Bambu Apus Pilihan dari Kebun Sodo
+                  </h4>
+                  <p class="font-body-sm text-body-sm text-on-surface-variant">
+                    Ditebang pada usia matang tepat, direndam secara alami untuk ketahanan kutu &amp; jamur, tanpa
+                    residu pemutih klorin kimia. Ramah lingkungan serta aman untuk wadah makanan.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <!-- Right Column: Commercial Details & Direct WhatsApp Bridge -->
+            <div class="lg:col-span-6 flex flex-col gap-space-md">
+              <!-- Category & Origin Badges -->
+              <div class="flex flex-wrap items-center gap-space-xs">
+                <span
+                  class="inline-flex items-center gap-1.5 px-space-md py-1 rounded-full bg-secondary-fixed text-on-secondary-container font-label-md text-label-md font-semibold">
+                  <span class="material-symbols-outlined text-[16px]">inventory_2</span>
+                  Kerajinan Bambu Ramah Lingkungan
+                </span>
+                <span
+                  class="inline-flex items-center gap-1.5 px-space-md py-1 rounded-full bg-surface-container-high text-secondary font-label-md text-label-md font-medium">
+                  <span class="material-symbols-outlined text-[16px]">pin_drop</span>
+                  Padukuhan Grogol, Sodo, Paliyan
+                </span>
+              </div>
+              <!-- Product Main Title -->
+              <div class="flex flex-col gap-1">
+                <h1 class="font-headline-lg text-headline-lg text-primary tracking-tight">
+                  Anyaman Keranjang Besek Bambu Halus (Set Hampers &amp; Souvenir)
+                </h1>
+                <p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-space-xs">
+                  <span>Kode Katalog: <strong class="text-on-surface font-mono">SDO-KRN-042</strong></span>
+                  <span class="text-outline-variant">•</span>
+                  <span class="text-secondary font-medium">Kategori Anyaman Unggulan Desa</span>
+                </p>
+              </div>
+              <!-- Pricing & Stock Surface -->
+              <div
+                class="p-space-lg rounded-xl bg-surface-container-lowest shadow-[0_4px_20px_-2px_rgba(27,77,62,0.06)] flex flex-col gap-space-sm">
+                <div class="flex flex-wrap items-baseline justify-between gap-space-sm">
+                  <div class="flex flex-col">
+                    <span
+                      class="font-label-sm text-label-sm text-secondary uppercase font-semibold tracking-wider">Harga
+                      Pengrajin Langsung</span>
+                    <div class="flex items-baseline gap-2">
+                      <span class="font-display-hero text-headline-lg font-bold text-primary tracking-tight">Rp
+                        35.000</span>
+                      <span class="font-body-sm text-body-sm text-on-surface-variant">/ paket set besek</span>
+                    </div>
+                  </div>
+                  <div
+                    class="inline-flex items-center gap-1.5 px-space-md py-1 rounded-full bg-primary-fixed text-primary font-label-md text-label-md font-semibold">
+                    <span class="w-2 h-2 rounded-full bg-primary-container animate-pulse"></span>
+                    <span>Stok Siap Kirim &amp; Menerima Pre-Order Custom</span>
+                  </div>
+                </div>
+                <p class="font-body-sm text-body-sm text-on-surface-variant">
+                  Menerima pesanan partai besar, paket souvenir pernikahan, bingkisan instansi, dan grosir reseller
+                  dengan potongan harga khusus langsung dari paguyuban pengrajin.
+                </p>
+              </div>
+              <!-- Product Narrative Description -->
+              <div class="flex flex-col gap-space-xs">
+                <h3 class="font-title-lg text-title-lg font-bold text-on-surface">Deskripsi Produk</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                  Keranjang anyaman besek bambu ini dikerjakan secara teliti oleh tangan-tangan terampil warga Padukuhan
+                  Grogol, Kalurahan Sodo. Menggunakan material bambu apus lokal berumur tua yang diiris lembut menjadi
+                  helai anyaman presisi tanpa serat tajam yang melukai tangan.
+                </p>
+                <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                  Melalui perlakuan pengeringan alami di bawah sinar matahari Gunungkidul, produk ini memiliki daya
+                  tahan prima terhadap lembap dan jamur tanpa pelapis zat kimia berbahaya. Sangat ideal untuk wadah
+                  hantaran syukuran kenduri, kemasan hampers Idul Fitri elegan, souvenir acara adat, maupun kotak
+                  penyimpanan barang bernuansa tradisional modern di hunian Anda.
+                </p>
+              </div>
+              <!-- Technical Specs Table/Cards -->
+              <div class="flex flex-col gap-space-xs pt-space-xs">
+                <h3 class="font-title-md text-title-md font-bold text-on-surface">Spesifikasi Detail</h3>
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-space-xs">
+                  <div class="p-space-sm rounded-lg bg-surface-container-low flex flex-col gap-1">
+                    <span class="font-label-sm text-label-sm text-on-surface-variant">Dimensi Luar</span>
+                    <span class="font-title-md text-title-md font-semibold text-primary">20 x 20 x 10 cm</span>
+                  </div>
+                  <div class="p-space-sm rounded-lg bg-surface-container-low flex flex-col gap-1">
+                    <span class="font-label-sm text-label-sm text-on-surface-variant">Bahan Baku</span>
+                    <span class="font-title-md text-title-md font-semibold text-primary">Bambu Apus Alami</span>
+                  </div>
+                  <div class="p-space-sm rounded-lg bg-surface-container-low flex flex-col gap-1">
+                    <span class="font-label-sm text-label-sm text-on-surface-variant">Finishing</span>
+                    <span class="font-title-md text-title-md font-semibold text-primary">Dihaluskan Rapi</span>
+                  </div>
+                  <div class="p-space-sm rounded-lg bg-surface-container-low flex flex-col gap-1">
+                    <span class="font-label-sm text-label-sm text-on-surface-variant">Perkiraan Berat</span>
+                    <span class="font-title-md text-title-md font-semibold text-primary">250 gram / pcs</span>
+                  </div>
+                </div>
+              </div>
+              <!-- Transactional Call To Action Buttons -->
+              <div class="pt-space-md flex flex-col gap-space-sm">
+                <!-- Main WhatsApp Purchase Bridge -->
+                <a class="w-full flex items-center justify-center gap-space-sm bg-primary-container hover:bg-primary text-on-primary py-space-md px-space-lg rounded-full font-title-lg text-title-lg font-bold shadow-[0_4px_16px_rgba(27,77,62,0.24)] hover:shadow-[0_6px_22px_rgba(27,77,62,0.32)] transition-all duration-200 transform hover:-translate-y-0.5 text-center"
+                  href="https://wa.me/6282134567890?text=Halo%20Pengrajin%20Bambu%20Mulyo,%20saya%20tertarik%20membeli%20Anyaman%20Keranjang%20Besek%20Bambu%20Halus%20dari%20Katalog%20SODO%20UMKM%20DIGITAL.%20Mohon%20info%20ketersediaan%20stok%20dan%20ongkos%20kirim."
+                  rel="noopener noreferrer" target="_blank">
+                  <span class="material-symbols-outlined text-[24px]">chat</span>
+                  <span>Hubungi Penjual via WhatsApp</span>
+                </a>
+                <!-- Sub Actions: Save & Share -->
+                <div class="flex items-center gap-space-sm">
+                  <button
+                    class="flex-1 flex items-center justify-center gap-2 py-space-sm px-space-md rounded-full bg-surface-container-low hover:bg-surface-container text-primary font-label-md text-label-md transition-colors"
+                    id="saveProductBtn" onclick="toggleSaveProduct()" type="button">
+                    <span class="material-symbols-outlined text-[20px]" id="saveIcon">bookmark_border</span>
+                    <span id="saveText">Simpan Produk</span>
+                  </button>
+                  <button
+                    class="flex-1 flex items-center justify-center gap-2 py-space-sm px-space-md rounded-full bg-surface-container-low hover:bg-surface-container text-primary font-label-md text-label-md transition-colors"
+                    onclick="shareProductLink()" type="button">
+                    <span class="material-symbols-outlined text-[20px]">share</span>
+                    <span id="shareFeedbackText">Bagikan Produk</span>
+                  </button>
+                </div>
+                <!-- Guarantee Note -->
+                <p
+                  class="font-body-sm text-body-sm text-on-surface-variant flex items-center justify-center gap-1.5 text-center">
+                  <span class="material-symbols-outlined text-[16px] text-primary">security</span>
+                  <span>Transaksi aman langsung dengan pengrajin lokal tanpa biaya perantara.</span>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Section: Seller / Maker Profile Card (Padukuhan Grogol) -->
+      <section class="w-full py-space-xl bg-surface-container-low">
+        <div class="max-w-[1280px] mx-auto px-margin-mobile md:px-margin">
+          <div
+            class="bg-surface-container-lowest rounded-xl p-space-lg md:p-space-xl shadow-sm flex flex-col lg:flex-row items-center justify-between gap-space-xl">
+            <!-- Left: Maker Identity & Bio -->
+            <div class="flex flex-col sm:flex-row items-center sm:items-start gap-space-lg text-center sm:text-left">
+              <div class="relative shrink-0">
+                <div class="w-24 h-24 sm:w-28 sm:h-28 rounded-full overflow-hidden bg-surface-container-high shadow-md">
+                  <img class="w-full h-full object-cover"
+                    data-alt="Warm portrait photograph of elderly Javanese bamboo artisan craftsman Bapak Maryanto and his wife Ibu Ratna smiling warmly in front of their home workshop in Dusun Grogol Sodo Gunungkidul surrounded by bamboo handicrafts, golden afternoon natural light."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQkxe-N6XEnDK4OJwEfv2x1KAocun_RwcfQavGqJX7WsmJcz1BWVWd4o8zR7IwmJWNpkAss9CDNAjqxjw-aXpU6qB7EzSnbNztuoJZgH268t1JyTfPxT4BMxzilqKs0_FR6ztB5WWPFupD2drePqKkkkhToZmtFCMJuERWyPhFovbVLcZtQt7UcJtzlrFDF6gMXc6LHgfcvd9Bu0EMZ-P_JqNrhFFqkR7FjLqWkhK3" />
+                </div>
+                <div
+                  class="absolute bottom-0 right-0 w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-sm"
+                  title="Pengrajin Terverifikasi">
+                  <span class="material-symbols-outlined text-[18px]">verified_user</span>
+                </div>
+              </div>
+              <div class="flex flex-col gap-1 max-w-xl">
+                <div class="flex flex-wrap items-center justify-center sm:justify-start gap-space-xs">
+                  <h2 class="font-headline-md text-headline-md font-bold text-on-surface">Pengrajin Bambu Mulyo</h2>
+                  <span
+                    class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-primary-fixed text-primary font-label-sm text-label-sm font-semibold">
+                    Binaan Kalurahan &amp; KKN UDB
+                  </span>
+                </div>
+                <p class="font-body-md text-body-md text-primary font-medium">
+                  Dikelola oleh: Bapak Maryanto &amp; Ibu Ratna
+                </p>
+                <p
+                  class="font-body-sm text-body-sm text-on-surface-variant pt-1 flex items-start justify-center sm:justify-start gap-1">
+                  <span class="material-symbols-outlined text-[18px] text-secondary shrink-0">location_on</span>
+                  <span>RT 04 / RW 02, Padukuhan Grogol, Kalurahan Sodo, Kapanewon Paliyan, Gunungkidul, D.I. Yogyakarta
+                    55871</span>
+                </p>
+                <div
+                  class="flex flex-wrap items-center justify-center sm:justify-start gap-x-space-md gap-y-1 pt-1 font-body-sm text-body-sm text-on-surface-variant">
+                  <span class="flex items-center gap-1">
+                    <span class="material-symbols-outlined text-[16px] text-primary">schedule</span>
+                    Pelayanan: Senin - Sabtu (08.00 - 17.00 WIB)
+                  </span>
+                  <span class="hidden sm:inline text-outline-variant">•</span>
+                  <span class="flex items-center gap-1 text-primary font-medium">
+                    <span class="material-symbols-outlined text-[16px]">call</span>
+                    +62 821-3456-7890
+                  </span>
+                </div>
+              </div>
+            </div>
+            <!-- Right: Action Buttons to explore artisan catalog -->
+            <div class="flex flex-col sm:flex-row lg:flex-col gap-space-sm w-full lg:w-auto shrink-0">
+              <a class="flex items-center justify-center gap-space-xs px-space-lg py-space-sm rounded-full bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md transition-colors shadow-sm"
+                href="katalog.html?category=kerajinan">
+                <span class="material-symbols-outlined text-[18px]">storefront</span>
+                <span>Lihat Semua Produk dari Pengrajin Bambu Mulyo</span>
+              </a>
+              <a class="flex items-center justify-center gap-space-xs px-space-lg py-space-sm rounded-full bg-surface-container hover:bg-surface-container-high text-primary font-label-md text-label-md transition-colors"
+                href="https://wa.me/6282134567890?text=Halo%20Bapak%20Maryanto%20dan%20Ibu%20Ratna,%20saya%20ingin%20berkonsultasi%20mengenai%20pemesanan%20kerajinan%20bambu%20dari%20Katalog%20Sodo"
+                rel="noopener noreferrer" target="_blank">
+                <span class="material-symbols-outlined text-[18px]">forum</span>
+                <span>Tanya Kustom Pesanan</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Section: Recommendations from the same Maker & Craft Category -->
+      <section class="w-full py-space-xl">
+        <div class="max-w-[1280px] mx-auto px-margin-mobile md:px-margin flex flex-col gap-space-lg">
+          <!-- Section Header -->
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-space-xs">
+            <div class="flex flex-col gap-1">
+              <span class="font-label-sm text-label-sm text-secondary uppercase font-semibold tracking-wider">Pilihan
+                Produk Serupa</span>
+              <h2 class="font-headline-lg text-headline-lg text-primary tracking-tight">Karya Anyaman Unggulan Lainnya
+              </h2>
+              <p class="font-body-md text-body-md text-on-surface-variant">Produk kerajinan bambu bermutu tinggi dari
+                pengrajin Padukuhan Grogol &amp; sekitarnya.</p>
+            </div>
+            <a class="inline-flex items-center gap-1 font-title-md text-title-md text-primary font-semibold hover:text-primary-container transition-colors group"
+              href="katalog.html?category=kerajinan">
+              <span>Katalog Kerajinan Lengkap</span>
+              <span
+                class="material-symbols-outlined text-[20px] transition-transform group-hover:translate-x-1">arrow_forward</span>
+            </a>
+          </div>
+          <!-- Recommendation Grid: 4 Cards -->
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-space-md sm:gap-space-lg">
+            <!-- Card 1: Tampah Bambu -->
+            <div
+              class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-200 flex flex-col group">
+              <div class="relative w-full aspect-square bg-surface-container overflow-hidden">
+                <img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+                  data-alt="Traditional round Indonesian winnowing tray tampah made of finely woven bamboo, clean tight craft pattern, natural sun-dried tone, rustic home kitchen product photograph on neutral surface"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6631VLNELhrun2Lb4Qnd1f7uA1Rk4nqwf2Pk1Jbt-jU4Zi3ddXWX9X7TTKUSNeOxK9NTUhJmyDsqJ1KZWuOVKHhZqGn0qEfrS-4_H8Excy0girhsqd8sB4xhnfv3YRD5LEWEvh4yVFCxRjH5l2J8XxxpAMMd02ZRAmnfQNvRcKIutS8r5jhTAwlFpfENIdmL6YBSUO4Jn9KG1u1ok_m4_zrKlQe8aSsKD32pqbUgK" />
+                <span
+                  class="absolute top-2 left-2 px-2 py-0.5 rounded-full bg-surface/90 backdrop-blur-sm text-primary font-label-sm text-[11px] font-semibold">
+                  Kerajinan Bambu
+                </span>
+              </div>
+              <div class="p-space-md flex flex-col flex-1 justify-between gap-space-sm">
+                <div class="flex flex-col gap-1">
+                  <span class="font-body-sm text-[11px] text-on-surface-variant">Pengrajin Bambu Mulyo</span>
+                  <h3
+                    class="font-title-md text-title-md text-on-surface font-semibold group-hover:text-primary transition-colors line-clamp-2">
+                    Tampah Bambu Motif Serat Halus
+                  </h3>
+                  <p class="font-title-lg text-title-lg font-bold text-primary mt-1">Rp 25.000</p>
+                </div>
+                <a class="w-full flex items-center justify-center gap-1.5 py-space-xs px-space-sm rounded-full bg-surface-container-low hover:bg-primary-container text-primary hover:text-on-primary font-label-md text-label-md transition-all"
+                  href="https://wa.me/6282134567890?text=Halo,%20saya%20tertarik%20dengan%20Tampah%20Bambu%20Motif%20Serat%20Halus%20seharga%20Rp%2025.000%20dari%20Katalog%20SODO"
+                  rel="noopener noreferrer" target="_blank">
+                  <span class="material-symbols-outlined text-[16px]">chat</span>
+                  <span>Beli via WA</span>
+                </a>
+              </div>
+            </div>
+            <!-- Card 2: Piring Anyaman Bambu Lidi -->
+            <div
+              class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-200 flex flex-col group">
+              <div class="relative w-full aspect-square bg-surface-container overflow-hidden">
+                <img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+                  data-alt="Handmade woven bamboo rib plate piring lidi used in traditional catering and eco restaurants, neat radial swirl pattern, natural earthy finish, artisanal table accessory photo"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuALHgtRFdHXLz-1lDWaxsV1udxtpOjmw1DiVaidSaY8FAKu08S8YNbx0DTWeq6_FLFNfzjD0j8So5Nmyb3RczEcNYtwJl9mQj02YNisa0INRbNpLLaZbHQHs0IwIV4OcgIngmbP3L9Lx2TYXErTAhpTMrOamTvEY2DSz6j6Bnk09W6_55BVjjop_a5CcdRn1fFTt1Cso2159yRBwn3_UmTiL-XJvwjgtEww7sCn1on8" />
+                <span
+                  class="absolute top-2 left-2 px-2 py-0.5 rounded-full bg-surface/90 backdrop-blur-sm text-primary font-label-sm text-[11px] font-semibold">
+                  Alat Saji Alami
+                </span>
+              </div>
+              <div class="p-space-md flex flex-col flex-1 justify-between gap-space-sm">
+                <div class="flex flex-col gap-1">
+                  <span class="font-body-sm text-[11px] text-on-surface-variant">Pengrajin Bambu Mulyo</span>
+                  <h3
+                    class="font-title-md text-title-md text-on-surface font-semibold group-hover:text-primary transition-colors line-clamp-2">
+                    Piring Anyaman Bambu Lidi
+                  </h3>
+                  <p class="font-title-lg text-title-lg font-bold text-primary mt-1">Rp 12.000</p>
+                </div>
+                <a class="w-full flex items-center justify-center gap-1.5 py-space-xs px-space-sm rounded-full bg-surface-container-low hover:bg-primary-container text-primary hover:text-on-primary font-label-md text-label-md transition-all"
+                  href="https://wa.me/6282134567890?text=Halo,%20saya%20tertarik%20dengan%20Piring%20Anyaman%20Bambu%20Lidi%20seharga%20Rp%2012.000%20dari%20Katalog%20SODO"
+                  rel="noopener noreferrer" target="_blank">
+                  <span class="material-symbols-outlined text-[16px]">chat</span>
+                  <span>Beli via WA</span>
+                </a>
+              </div>
+            </div>
+            <!-- Card 3: Wadah Buah Bambu Estetik -->
+            <div
+              class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-200 flex flex-col group">
+              <div class="relative w-full aspect-square bg-surface-container overflow-hidden">
+                <img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+                  data-alt="Modern minimalist woven bamboo fruit bowl centerpiece holding green apples and tropical limes, elegant curve structure, warm wooden kitchen table backdrop, organic home decor aesthetic"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuATjsaDPs_VwT3o7rOs5vvdw3cRu0VB_C3weWzGD5D5t5MBR0u2bF3I4dV5HT7lQIgBXtgMDPwgqMbY1ojofUCXv0orAaJduI2xy1oRHIAu7LwGq56E5hLJnNKE6V8mNMsLeN2-dAF85M9W0m02y-kWAwbcYOnW_dX2iq3sOgtcp9VbFuNxcyDLdrSVdc0o_ieVMTEMw2hWVeNgs3iO-gFfGdEiZIB8jwcjSgr7edN8" />
+                <span
+                  class="absolute top-2 left-2 px-2 py-0.5 rounded-full bg-surface/90 backdrop-blur-sm text-primary font-label-sm text-[11px] font-semibold">
+                  Dekorasi Rumah
+                </span>
+              </div>
+              <div class="p-space-md flex flex-col flex-1 justify-between gap-space-sm">
+                <div class="flex flex-col gap-1">
+                  <span class="font-body-sm text-[11px] text-on-surface-variant">Sentra Anyaman Grogol</span>
+                  <h3
+                    class="font-title-md text-title-md text-on-surface font-semibold group-hover:text-primary transition-colors line-clamp-2">
+                    Wadah Buah Bambu Estetik
+                  </h3>
+                  <p class="font-title-lg text-title-lg font-bold text-primary mt-1">Rp 45.000</p>
+                </div>
+                <a class="w-full flex items-center justify-center gap-1.5 py-space-xs px-space-sm rounded-full bg-surface-container-low hover:bg-primary-container text-primary hover:text-on-primary font-label-md text-label-md transition-all"
+                  href="https://wa.me/6282134567890?text=Halo,%20saya%20tertarik%20dengan%20Wadah%20Buah%20Bambu%20Estetik%20seharga%20Rp%2045.000%20dari%20Katalog%20SODO"
+                  rel="noopener noreferrer" target="_blank">
+                  <span class="material-symbols-outlined text-[16px]">chat</span>
+                  <span>Beli via WA</span>
+                </a>
+              </div>
+            </div>
+            <!-- Card 4: Topi Caping Anyaman Petani -->
+            <div
+              class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-200 flex flex-col group">
+              <div class="relative w-full aspect-square bg-surface-container overflow-hidden">
+                <img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+                  data-alt="Traditional conical farmer sun hat caping bambu meticulously woven from fine bamboo, authentic rural Indonesian agricultural hat hanging on a rustic wooden fence in a village farm, sunny day"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuDh6UcyS6oHEGzzpEkFUH4AHwhQIBLLYQMzojlsneSlD95NEyPGze_3srL1rSpiScz7tguzSd9yGZbIkPSFI01dIU6lhhwanmE4Vi-GYZ9ekU9eDnvOi8GAwLJ49V8gSWbyfGwWX25tDLrRxLAly5cViRaEKVYG15a9fgTiTjd6BCqqNJSiGYXcPKdEh8sIkHRTTA-3y2tD4YBgYz0YZSMZKpxXBJFwRns08ltf9kP6" />
+                <span
+                  class="absolute top-2 left-2 px-2 py-0.5 rounded-full bg-surface/90 backdrop-blur-sm text-primary font-label-sm text-[11px] font-semibold">
+                  Khas Paliyan
+                </span>
+              </div>
+              <div class="p-space-md flex flex-col flex-1 justify-between gap-space-sm">
+                <div class="flex flex-col gap-1">
+                  <span class="font-body-sm text-[11px] text-on-surface-variant">Pengrajin Bambu Mulyo</span>
+                  <h3
+                    class="font-title-md text-title-md text-on-surface font-semibold group-hover:text-primary transition-colors line-clamp-2">
+                    Topi Caping Anyaman Petani
+                  </h3>
+                  <p class="font-title-lg text-title-lg font-bold text-primary mt-1">Rp 20.000</p>
+                </div>
+                <a class="w-full flex items-center justify-center gap-1.5 py-space-xs px-space-sm rounded-full bg-surface-container-low hover:bg-primary-container text-primary hover:text-on-primary font-label-md text-label-md transition-all"
+                  href="https://wa.me/6282134567890?text=Halo,%20saya%20tertarik%20dengan%20Topi%20Caping%20Anyaman%20Petani%20seharga%20Rp%2020.000%20dari%20Katalog%20SODO"
+                  rel="noopener noreferrer" target="_blank">
+                  <span class="material-symbols-outlined text-[16px]">chat</span>
+                  <span>Beli via WA</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Sticky Bottom Purchase Bar for Mobile Screens -->
+      <div
+        class="lg:hidden fixed bottom-0 left-0 right-0 z-40 bg-surface/95 backdrop-blur-md p-space-sm px-margin-mobile shadow-[0_-4px_20px_rgba(0,0,0,0.08)] flex items-center justify-between gap-space-md">
+        <div class="flex flex-col">
+          <span class="font-label-sm text-[11px] text-on-surface-variant leading-none">Harga Pengrajin</span>
+          <span class="font-title-lg text-title-lg font-bold text-primary leading-tight">Rp 35.000</span>
+        </div>
+        <a class="flex-1 flex items-center justify-center gap-2 bg-primary-container hover:bg-primary text-on-primary py-2.5 px-space-md rounded-full font-label-md text-label-md font-bold shadow-md transition-colors"
+          href="https://wa.me/6282134567890?text=Halo%20Pengrajin%20Bambu%20Mulyo,%20saya%20tertarik%20membeli%20Anyaman%20Keranjang%20Besek%20Bambu%20Halus%20dari%20Katalog%20SODO"
+          rel="noopener noreferrer" target="_blank">
+          <span class="material-symbols-outlined text-[18px]">chat</span>
+          <span>Beli via WhatsApp</span>
         </a>
       </div>
+      <!-- Interactive JavaScript for Product Page Experience -->
+      <script src="assets/js/detail.js"></script>
     </div>
-  </div>
-</header><main class="w-full pt-20 bg-surface min-h-[calc(100vh-80px)]"><div class="flex flex-col w-full">
-<!-- Top Breadcrumb & Quick Actions Bar -->
-<section class="w-full bg-surface-container-lowest/70 backdrop-blur-md">
-<div class="max-w-[1280px] mx-auto px-margin-mobile md:px-margin py-space-md flex flex-wrap items-center justify-between gap-y-space-xs gap-x-space-md text-on-surface-variant">
-<nav aria-label="Breadcrumb" class="flex items-center flex-wrap gap-space-xs font-body-sm text-body-sm">
-<a class="hover:text-primary transition-colors flex items-center gap-1" href="index.html">
-<span class="material-symbols-outlined text-[16px] text-primary">cottage</span>
-<span>Beranda</span>
-</a>
-<span class="text-outline-variant">/</span>
-<a class="hover:text-primary transition-colors" href="katalog.html">Katalog UMKM</a>
-<span class="text-outline-variant">/</span>
-<a class="hover:text-primary transition-colors" href="katalog.html?category=kerajinan">Kerajinan</a>
-<span class="text-outline-variant">/</span>
-<span class="text-primary font-medium truncate max-w-[220px] sm:max-w-md">Anyaman Keranjang Besek Bambu Halus Multiguna</span>
-</nav>
-<div class="flex items-center gap-space-sm text-on-surface-variant font-label-sm text-label-sm">
-<span class="inline-flex items-center gap-1.5 px-space-sm py-1 rounded-full bg-surface-container-high text-primary font-semibold">
-<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">verified</span>
-          Terverifikasi Kalurahan Sodo
-        </span>
-<span class="text-outline-variant hidden sm:inline">•</span>
-<span class="hidden sm:inline text-secondary font-medium">Paliyan, Gunungkidul</span>
-</div>
-</div>
-</section>
-<!-- Main Product Detail Canvas -->
-<section class="w-full py-space-lg md:py-space-xl">
-<div class="max-w-[1280px] mx-auto px-margin-mobile md:px-margin">
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg lg:gap-space-xl items-start">
-<!-- Left Column: Rich Artisan Image Gallery -->
-<div class="lg:col-span-6 flex flex-col gap-space-md">
-<!-- Featured Image Frame with Artisan Badge Overlay -->
-<div class="relative w-full aspect-[4/3] sm:aspect-square bg-surface-container rounded-xl overflow-hidden shadow-md group">
-<img class="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-105" data-alt="Handcrafted Javanese bamboo woven gift basket besek with neat artisanal natural strips, warm natural morning sunlight illuminating delicate bamboo fibers, displayed on a weathered rustic teak table with dried coconut shells and tropical foliage in a rural workshop in Sodo Gunungkidul, editorial still life product photography." id="mainProductImage" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBg5gSCw4-NyF8n19fxKDWLpeAenJabBwseCEj8XGRCfDTx2vtZHQ4oB2bqUThAJNMplJoeq5256HQjUQ7LVtlj0DZKC19pF7WPu8GNXVG9uHfVev62I6lkfbw5tru_FDg2Ye2zDXjInNj-W44RqNCB4n_SAaeeH8eMufnRHylPTOox5uIw02jTgyyTDrifNlumDBRVLUI6qNstG7kpkj8_5BLelRWR_0vRBFICsh4K"/>
-<!-- Contextual Badges -->
-<div class="absolute top-4 left-4 flex flex-col gap-2 pointer-events-none">
-<span class="inline-flex items-center gap-1.5 px-space-md py-1 rounded-full bg-surface/90 backdrop-blur-md text-primary font-label-sm text-label-sm font-bold shadow-sm">
-<span class="material-symbols-outlined text-[16px] text-primary" style="font-variation-settings: 'FILL' 1;">eco</span>
-                100% Bambu Alami Sodo
-              </span>
-<span class="inline-flex items-center gap-1 px-space-sm py-0.5 rounded-full bg-surface-container-highest/90 backdrop-blur-md text-tertiary-container font-label-sm text-label-sm font-medium shadow-sm">
-<span class="material-symbols-outlined text-[14px]">handshake</span>
-                Produk Karya Tangan Asli
-              </span>
-</div>
-<div class="absolute bottom-4 right-4 pointer-events-none">
-<span class="inline-flex items-center gap-1.5 px-space-sm py-1 rounded-lg bg-surface/85 backdrop-blur-md text-on-surface font-label-sm text-label-sm">
-<span class="material-symbols-outlined text-[16px]">zoom_in</span>
-<span>Ketuk sudut untuk ganti sudut pandang</span>
-</span>
-</div>
-</div>
-<!-- Thumbnails Selector -->
-<div class="grid grid-cols-4 gap-space-sm">
-<button aria-label="Sudut Tampak Depan" class="thumb-btn active relative aspect-square rounded-lg overflow-hidden bg-surface-container p-0.5 transition-all outline-none ring-2 ring-primary ring-offset-2" onclick="changeThumbnail(this, 'Detailed close-up macro of finely sliced yellow-golden bamboo woven strands, clean tight weave pattern, artisanal handicraft texture from Sodo Paliyan craft workshop, soft directional warm ambient lighting')" type="button">
-<img class="w-full h-full object-cover rounded" data-alt="Detailed close-up macro of finely sliced yellow-golden bamboo woven strands, clean tight weave pattern, artisanal handicraft texture from Sodo Paliyan craft workshop, soft directional warm ambient lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuACPr2RBFDUEZWP2CoK7v9pDvFd2P0tr2clmRhvktPNHQWGbDM7bPNmD9RAXQkaUwDfTCeYxQz6b6SLxeO2h6asxW3b9-nuM1CaDYVHcAn110q5iysBy3nJNa5yLMWqHB0Bsg0LeM9eXP2U4s9c9egpRgU9DML-oGkrOiAEmGPbrnNT4xJW1jgcEgGFjHw1UoBYDjmH5m26j18jSK2XAYJY8r-61Cbd1VorsFKaAttl"/>
-<span class="absolute bottom-1 left-1 right-1 text-center bg-inverse-surface/80 text-inverse-on-surface font-label-sm text-[10px] py-0.5 rounded backdrop-blur-sm">Tampak Depan</span>
-</button>
-<button aria-label="Sudut Tampak Atas" class="thumb-btn relative aspect-square rounded-lg overflow-hidden bg-surface-container p-0.5 transition-all outline-none opacity-70 hover:opacity-100" onclick="changeThumbnail(this, 'Top down flat-lay view of open handcrafted bamboo besek hamper basket filled with traditional Javanese snacks, eco-friendly food packaging styling, warm aesthetic beige undertones, Gunungkidul culinary culture')" type="button">
-<img class="w-full h-full object-cover rounded" data-alt="Top down flat-lay view of open handcrafted bamboo besek hamper basket filled with traditional Javanese snacks, eco-friendly food packaging styling, warm aesthetic beige undertones, Gunungkidul culinary culture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAIuxoA3NkMn8LtiiPNQSDe9CK_fNakCmVjUpIrOnsOL-dtTIrp03xiveuObxAzj40WI_t_gUrEiPAKyRPOJq-4oZoM6g-UkE4g1ILa14NaZd1EkDmwTbSJwYErO4PJBE-24WrIGPMx0HZxv4Eh6xrM0-04WqAUdAP4E1wFaydwsfnPsqNVfsN7bt6FLCQVnie7xn8KFi_yxfw6Jh1NjSRBUkOBgjTS5d3IdsC0C_G"/>
-<span class="absolute bottom-1 left-1 right-1 text-center bg-inverse-surface/80 text-inverse-on-surface font-label-sm text-[10px] py-0.5 rounded backdrop-blur-sm">Tampak Atas</span>
-</button>
-<button aria-label="Detail Serat Anyaman" class="thumb-btn relative aspect-square rounded-lg overflow-hidden bg-surface-container p-0.5 transition-all outline-none opacity-70 hover:opacity-100" onclick="changeThumbnail(this, 'Extreme macro texture of smooth treated bamboo skin fibers showing moisture-resistant natural finish without synthetic gloss chemical sheen, genuine rural craftsmanship details in Sodo village')" type="button">
-<img class="w-full h-full object-cover rounded" data-alt="Extreme macro texture of smooth treated bamboo skin fibers showing moisture-resistant natural finish without synthetic gloss chemical sheen, genuine rural craftsmanship details in Sodo village" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkhA1VYBFNdtb351tp5YGHW6OuqUcIZQaIipwBWnMP1KeKuuuoDAMgR5yJxZBQn22Qmzm11LVafEAAaMPlLOx0Iw0i_DDtoyiPBQEQo1NrzpR4jn5vLMfHD_xZjFMjDSJWehew5u_nRR9ffDzmTEbxIIAWifeyDfPzQIsMJToMjFlWfESJQXZPJQiliSaYJijQYfHgTszAIuN2Jou2C14cMFFkEfxGjCvdD1cwSdsQ"/>
-<span class="absolute bottom-1 left-1 right-1 text-center bg-inverse-surface/80 text-inverse-on-surface font-label-sm text-[10px] py-0.5 rounded backdrop-blur-sm">Serat Halus</span>
-</button>
-<button aria-label="Set Hampers &amp; Souvenir" class="thumb-btn relative aspect-square rounded-lg overflow-hidden bg-surface-container p-0.5 transition-all outline-none opacity-70 hover:opacity-100" onclick="changeThumbnail(this, 'Stack of five natural woven bamboo gift boxes tied with authentic brown jute twine string and dried floral sprig ornament, modern rustic Indonesian wedding souvenir presentation, warm natural lighting')" type="button">
-<img class="w-full h-full object-cover rounded" data-alt="Stack of five natural woven bamboo gift boxes tied with authentic brown jute twine string and dried floral sprig ornament, modern rustic Indonesian wedding souvenir presentation, warm natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhKRUbCPzaYPowZkGlAWmpazu3XF4FGQJrziRTzwFLdEtpl1L53dmYKcgMh7D_WXUdysyPr7vq8-g7UY3kzl1d7580U_-wetYUEYSOI5oUPfkY-W8w64qiyofxzeIw7cWwY8wrYlJw2a27Wlo6JBFOUtyaTdxZqc9tCob4adzlQYLHMdgYO2kAcyDB3Q8qr08YfJ_QVgYBdpsJKoeYuJA-QKEvj9JQJBJsAM9P2xHM"/>
-<span class="absolute bottom-1 left-1 right-1 text-center bg-inverse-surface/80 text-inverse-on-surface font-label-sm text-[10px] py-0.5 rounded backdrop-blur-sm">Set Hampers</span>
-</button>
-</div>
-<!-- Sustainable Craft Micro-Banner -->
-<div class="p-space-md rounded-xl bg-surface-container-low flex items-start gap-space-md shadow-sm">
-<div class="w-10 h-10 rounded-full bg-primary-fixed text-primary flex items-center justify-center shrink-0">
-<span class="material-symbols-outlined text-[20px]">forest</span>
-</div>
-<div class="flex flex-col gap-0.5">
-<h4 class="font-title-md text-title-md text-on-surface font-bold">Bambu Apus Pilihan dari Kebun Sodo</h4>
-<p class="font-body-sm text-body-sm text-on-surface-variant">
-                Ditebang pada usia matang tepat, direndam secara alami untuk ketahanan kutu &amp; jamur, tanpa residu pemutih klorin kimia. Ramah lingkungan serta aman untuk wadah makanan.
-              </p>
-</div>
-</div>
-</div>
-<!-- Right Column: Commercial Details & Direct WhatsApp Bridge -->
-<div class="lg:col-span-6 flex flex-col gap-space-md">
-<!-- Category & Origin Badges -->
-<div class="flex flex-wrap items-center gap-space-xs">
-<span class="inline-flex items-center gap-1.5 px-space-md py-1 rounded-full bg-secondary-fixed text-on-secondary-container font-label-md text-label-md font-semibold">
-<span class="material-symbols-outlined text-[16px]">inventory_2</span>
-              Kerajinan Bambu Ramah Lingkungan
-            </span>
-<span class="inline-flex items-center gap-1.5 px-space-md py-1 rounded-full bg-surface-container-high text-secondary font-label-md text-label-md font-medium">
-<span class="material-symbols-outlined text-[16px]">pin_drop</span>
-              Padukuhan Grogol, Sodo, Paliyan
-            </span>
-</div>
-<!-- Product Main Title -->
-<div class="flex flex-col gap-1">
-<h1 class="font-headline-lg text-headline-lg text-primary tracking-tight">
-              Anyaman Keranjang Besek Bambu Halus (Set Hampers &amp; Souvenir)
-            </h1>
-<p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-space-xs">
-<span>Kode Katalog: <strong class="text-on-surface font-mono">SDO-KRN-042</strong></span>
-<span class="text-outline-variant">•</span>
-<span class="text-secondary font-medium">Kategori Anyaman Unggulan Desa</span>
-</p>
-</div>
-<!-- Pricing & Stock Surface -->
-<div class="p-space-lg rounded-xl bg-surface-container-lowest shadow-[0_4px_20px_-2px_rgba(27,77,62,0.06)] flex flex-col gap-space-sm">
-<div class="flex flex-wrap items-baseline justify-between gap-space-sm">
-<div class="flex flex-col">
-<span class="font-label-sm text-label-sm text-secondary uppercase font-semibold tracking-wider">Harga Pengrajin Langsung</span>
-<div class="flex items-baseline gap-2">
-<span class="font-display-hero text-headline-lg font-bold text-primary tracking-tight">Rp 35.000</span>
-<span class="font-body-sm text-body-sm text-on-surface-variant">/ paket set besek</span>
-</div>
-</div>
-<div class="inline-flex items-center gap-1.5 px-space-md py-1 rounded-full bg-primary-fixed text-primary font-label-md text-label-md font-semibold">
-<span class="w-2 h-2 rounded-full bg-primary-container animate-pulse"></span>
-<span>Stok Siap Kirim &amp; Menerima Pre-Order Custom</span>
-</div>
-</div>
-<p class="font-body-sm text-body-sm text-on-surface-variant">
-              Menerima pesanan partai besar, paket souvenir pernikahan, bingkisan instansi, dan grosir reseller dengan potongan harga khusus langsung dari paguyuban pengrajin.
-            </p>
-</div>
-<!-- Product Narrative Description -->
-<div class="flex flex-col gap-space-xs">
-<h3 class="font-title-lg text-title-lg font-bold text-on-surface">Deskripsi Produk</h3>
-<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
-              Keranjang anyaman besek bambu ini dikerjakan secara teliti oleh tangan-tangan terampil warga Padukuhan Grogol, Kalurahan Sodo. Menggunakan material bambu apus lokal berumur tua yang diiris lembut menjadi helai anyaman presisi tanpa serat tajam yang melukai tangan.
-            </p>
-<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
-              Melalui perlakuan pengeringan alami di bawah sinar matahari Gunungkidul, produk ini memiliki daya tahan prima terhadap lembap dan jamur tanpa pelapis zat kimia berbahaya. Sangat ideal untuk wadah hantaran syukuran kenduri, kemasan hampers Idul Fitri elegan, souvenir acara adat, maupun kotak penyimpanan barang bernuansa tradisional modern di hunian Anda.
-            </p>
-</div>
-<!-- Technical Specs Table/Cards -->
-<div class="flex flex-col gap-space-xs pt-space-xs">
-<h3 class="font-title-md text-title-md font-bold text-on-surface">Spesifikasi Detail</h3>
-<div class="grid grid-cols-2 sm:grid-cols-4 gap-space-xs">
-<div class="p-space-sm rounded-lg bg-surface-container-low flex flex-col gap-1">
-<span class="font-label-sm text-label-sm text-on-surface-variant">Dimensi Luar</span>
-<span class="font-title-md text-title-md font-semibold text-primary">20 x 20 x 10 cm</span>
-</div>
-<div class="p-space-sm rounded-lg bg-surface-container-low flex flex-col gap-1">
-<span class="font-label-sm text-label-sm text-on-surface-variant">Bahan Baku</span>
-<span class="font-title-md text-title-md font-semibold text-primary">Bambu Apus Alami</span>
-</div>
-<div class="p-space-sm rounded-lg bg-surface-container-low flex flex-col gap-1">
-<span class="font-label-sm text-label-sm text-on-surface-variant">Finishing</span>
-<span class="font-title-md text-title-md font-semibold text-primary">Dihaluskan Rapi</span>
-</div>
-<div class="p-space-sm rounded-lg bg-surface-container-low flex flex-col gap-1">
-<span class="font-label-sm text-label-sm text-on-surface-variant">Perkiraan Berat</span>
-<span class="font-title-md text-title-md font-semibold text-primary">250 gram / pcs</span>
-</div>
-</div>
-</div>
-<!-- Transactional Call To Action Buttons -->
-<div class="pt-space-md flex flex-col gap-space-sm">
-<!-- Main WhatsApp Purchase Bridge -->
-<a class="w-full flex items-center justify-center gap-space-sm bg-primary-container hover:bg-primary text-on-primary py-space-md px-space-lg rounded-full font-title-lg text-title-lg font-bold shadow-[0_4px_16px_rgba(27,77,62,0.24)] hover:shadow-[0_6px_22px_rgba(27,77,62,0.32)] transition-all duration-200 transform hover:-translate-y-0.5 text-center" href="https://wa.me/6282134567890?text=Halo%20Pengrajin%20Bambu%20Mulyo,%20saya%20tertarik%20membeli%20Anyaman%20Keranjang%20Besek%20Bambu%20Halus%20dari%20Katalog%20SODO%20UMKM%20DIGITAL.%20Mohon%20info%20ketersediaan%20stok%20dan%20ongkos%20kirim." rel="noopener noreferrer" target="_blank">
-<span class="material-symbols-outlined text-[24px]">chat</span>
-<span>Hubungi Penjual via WhatsApp</span>
-</a>
-<!-- Sub Actions: Save & Share -->
-<div class="flex items-center gap-space-sm">
-<button class="flex-1 flex items-center justify-center gap-2 py-space-sm px-space-md rounded-full bg-surface-container-low hover:bg-surface-container text-primary font-label-md text-label-md transition-colors" id="saveProductBtn" onclick="toggleSaveProduct()" type="button">
-<span class="material-symbols-outlined text-[20px]" id="saveIcon">bookmark_border</span>
-<span id="saveText">Simpan Produk</span>
-</button>
-<button class="flex-1 flex items-center justify-center gap-2 py-space-sm px-space-md rounded-full bg-surface-container-low hover:bg-surface-container text-primary font-label-md text-label-md transition-colors" onclick="shareProductLink()" type="button">
-<span class="material-symbols-outlined text-[20px]">share</span>
-<span id="shareFeedbackText">Bagikan Produk</span>
-</button>
-</div>
-<!-- Guarantee Note -->
-<p class="font-body-sm text-body-sm text-on-surface-variant flex items-center justify-center gap-1.5 text-center">
-<span class="material-symbols-outlined text-[16px] text-primary">security</span>
-<span>Transaksi aman langsung dengan pengrajin lokal tanpa biaya perantara.</span>
-</p>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- Section: Seller / Maker Profile Card (Padukuhan Grogol) -->
-<section class="w-full py-space-xl bg-surface-container-low">
-<div class="max-w-[1280px] mx-auto px-margin-mobile md:px-margin">
-<div class="bg-surface-container-lowest rounded-xl p-space-lg md:p-space-xl shadow-sm flex flex-col lg:flex-row items-center justify-between gap-space-xl">
-<!-- Left: Maker Identity & Bio -->
-<div class="flex flex-col sm:flex-row items-center sm:items-start gap-space-lg text-center sm:text-left">
-<div class="relative shrink-0">
-<div class="w-24 h-24 sm:w-28 sm:h-28 rounded-full overflow-hidden bg-surface-container-high shadow-md">
-<img class="w-full h-full object-cover" data-alt="Warm portrait photograph of elderly Javanese bamboo artisan craftsman Bapak Maryanto and his wife Ibu Ratna smiling warmly in front of their home workshop in Dusun Grogol Sodo Gunungkidul surrounded by bamboo handicrafts, golden afternoon natural light." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQkxe-N6XEnDK4OJwEfv2x1KAocun_RwcfQavGqJX7WsmJcz1BWVWd4o8zR7IwmJWNpkAss9CDNAjqxjw-aXpU6qB7EzSnbNztuoJZgH268t1JyTfPxT4BMxzilqKs0_FR6ztB5WWPFupD2drePqKkkkhToZmtFCMJuERWyPhFovbVLcZtQt7UcJtzlrFDF6gMXc6LHgfcvd9Bu0EMZ-P_JqNrhFFqkR7FjLqWkhK3"/>
-</div>
-<div class="absolute bottom-0 right-0 w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-sm" title="Pengrajin Terverifikasi">
-<span class="material-symbols-outlined text-[18px]">verified_user</span>
-</div>
-</div>
-<div class="flex flex-col gap-1 max-w-xl">
-<div class="flex flex-wrap items-center justify-center sm:justify-start gap-space-xs">
-<h2 class="font-headline-md text-headline-md font-bold text-on-surface">Pengrajin Bambu Mulyo</h2>
-<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-primary-fixed text-primary font-label-sm text-label-sm font-semibold">
-                Binaan Kalurahan &amp; KKN UDB
-              </span>
-</div>
-<p class="font-body-md text-body-md text-primary font-medium">
-              Dikelola oleh: Bapak Maryanto &amp; Ibu Ratna
-            </p>
-<p class="font-body-sm text-body-sm text-on-surface-variant pt-1 flex items-start justify-center sm:justify-start gap-1">
-<span class="material-symbols-outlined text-[18px] text-secondary shrink-0">location_on</span>
-<span>RT 04 / RW 02, Padukuhan Grogol, Kalurahan Sodo, Kapanewon Paliyan, Gunungkidul, D.I. Yogyakarta 55871</span>
-</p>
-<div class="flex flex-wrap items-center justify-center sm:justify-start gap-x-space-md gap-y-1 pt-1 font-body-sm text-body-sm text-on-surface-variant">
-<span class="flex items-center gap-1">
-<span class="material-symbols-outlined text-[16px] text-primary">schedule</span>
-                Pelayanan: Senin - Sabtu (08.00 - 17.00 WIB)
-              </span>
-<span class="hidden sm:inline text-outline-variant">•</span>
-<span class="flex items-center gap-1 text-primary font-medium">
-<span class="material-symbols-outlined text-[16px]">call</span>
-                +62 821-3456-7890
-              </span>
-</div>
-</div>
-</div>
-<!-- Right: Action Buttons to explore artisan catalog -->
-<div class="flex flex-col sm:flex-row lg:flex-col gap-space-sm w-full lg:w-auto shrink-0">
-<a class="flex items-center justify-center gap-space-xs px-space-lg py-space-sm rounded-full bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md transition-colors shadow-sm" href="katalog.html?category=kerajinan">
-<span class="material-symbols-outlined text-[18px]">storefront</span>
-<span>Lihat Semua Produk dari Pengrajin Bambu Mulyo</span>
-</a>
-<a class="flex items-center justify-center gap-space-xs px-space-lg py-space-sm rounded-full bg-surface-container hover:bg-surface-container-high text-primary font-label-md text-label-md transition-colors" href="https://wa.me/6282134567890?text=Halo%20Bapak%20Maryanto%20dan%20Ibu%20Ratna,%20saya%20ingin%20berkonsultasi%20mengenai%20pemesanan%20kerajinan%20bambu%20dari%20Katalog%20Sodo" rel="noopener noreferrer" target="_blank">
-<span class="material-symbols-outlined text-[18px]">forum</span>
-<span>Tanya Kustom Pesanan</span>
-</a>
-</div>
-</div>
-</div>
-</section>
-<!-- Section: Recommendations from the same Maker & Craft Category -->
-<section class="w-full py-space-xl">
-<div class="max-w-[1280px] mx-auto px-margin-mobile md:px-margin flex flex-col gap-space-lg">
-<!-- Section Header -->
-<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-xs">
-<div class="flex flex-col gap-1">
-<span class="font-label-sm text-label-sm text-secondary uppercase font-semibold tracking-wider">Pilihan Produk Serupa</span>
-<h2 class="font-headline-lg text-headline-lg text-primary tracking-tight">Karya Anyaman Unggulan Lainnya</h2>
-<p class="font-body-md text-body-md text-on-surface-variant">Produk kerajinan bambu bermutu tinggi dari pengrajin Padukuhan Grogol &amp; sekitarnya.</p>
-</div>
-<a class="inline-flex items-center gap-1 font-title-md text-title-md text-primary font-semibold hover:text-primary-container transition-colors group" href="katalog.html?category=kerajinan">
-<span>Katalog Kerajinan Lengkap</span>
-<span class="material-symbols-outlined text-[20px] transition-transform group-hover:translate-x-1">arrow_forward</span>
-</a>
-</div>
-<!-- Recommendation Grid: 4 Cards -->
-<div class="grid grid-cols-2 lg:grid-cols-4 gap-space-md sm:gap-space-lg">
-<!-- Card 1: Tampah Bambu -->
-<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-200 flex flex-col group">
-<div class="relative w-full aspect-square bg-surface-container overflow-hidden">
-<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Traditional round Indonesian winnowing tray tampah made of finely woven bamboo, clean tight craft pattern, natural sun-dried tone, rustic home kitchen product photograph on neutral surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6631VLNELhrun2Lb4Qnd1f7uA1Rk4nqwf2Pk1Jbt-jU4Zi3ddXWX9X7TTKUSNeOxK9NTUhJmyDsqJ1KZWuOVKHhZqGn0qEfrS-4_H8Excy0girhsqd8sB4xhnfv3YRD5LEWEvh4yVFCxRjH5l2J8XxxpAMMd02ZRAmnfQNvRcKIutS8r5jhTAwlFpfENIdmL6YBSUO4Jn9KG1u1ok_m4_zrKlQe8aSsKD32pqbUgK"/>
-<span class="absolute top-2 left-2 px-2 py-0.5 rounded-full bg-surface/90 backdrop-blur-sm text-primary font-label-sm text-[11px] font-semibold">
-              Kerajinan Bambu
-            </span>
-</div>
-<div class="p-space-md flex flex-col flex-1 justify-between gap-space-sm">
-<div class="flex flex-col gap-1">
-<span class="font-body-sm text-[11px] text-on-surface-variant">Pengrajin Bambu Mulyo</span>
-<h3 class="font-title-md text-title-md text-on-surface font-semibold group-hover:text-primary transition-colors line-clamp-2">
-                Tampah Bambu Motif Serat Halus
-              </h3>
-<p class="font-title-lg text-title-lg font-bold text-primary mt-1">Rp 25.000</p>
-</div>
-<a class="w-full flex items-center justify-center gap-1.5 py-space-xs px-space-sm rounded-full bg-surface-container-low hover:bg-primary-container text-primary hover:text-on-primary font-label-md text-label-md transition-all" href="https://wa.me/6282134567890?text=Halo,%20saya%20tertarik%20dengan%20Tampah%20Bambu%20Motif%20Serat%20Halus%20seharga%20Rp%2025.000%20dari%20Katalog%20SODO" rel="noopener noreferrer" target="_blank">
-<span class="material-symbols-outlined text-[16px]">chat</span>
-<span>Beli via WA</span>
-</a>
-</div>
-</div>
-<!-- Card 2: Piring Anyaman Bambu Lidi -->
-<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-200 flex flex-col group">
-<div class="relative w-full aspect-square bg-surface-container overflow-hidden">
-<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Handmade woven bamboo rib plate piring lidi used in traditional catering and eco restaurants, neat radial swirl pattern, natural earthy finish, artisanal table accessory photo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuALHgtRFdHXLz-1lDWaxsV1udxtpOjmw1DiVaidSaY8FAKu08S8YNbx0DTWeq6_FLFNfzjD0j8So5Nmyb3RczEcNYtwJl9mQj02YNisa0INRbNpLLaZbHQHs0IwIV4OcgIngmbP3L9Lx2TYXErTAhpTMrOamTvEY2DSz6j6Bnk09W6_55BVjjop_a5CcdRn1fFTt1Cso2159yRBwn3_UmTiL-XJvwjgtEww7sCn1on8"/>
-<span class="absolute top-2 left-2 px-2 py-0.5 rounded-full bg-surface/90 backdrop-blur-sm text-primary font-label-sm text-[11px] font-semibold">
-              Alat Saji Alami
-            </span>
-</div>
-<div class="p-space-md flex flex-col flex-1 justify-between gap-space-sm">
-<div class="flex flex-col gap-1">
-<span class="font-body-sm text-[11px] text-on-surface-variant">Pengrajin Bambu Mulyo</span>
-<h3 class="font-title-md text-title-md text-on-surface font-semibold group-hover:text-primary transition-colors line-clamp-2">
-                Piring Anyaman Bambu Lidi
-              </h3>
-<p class="font-title-lg text-title-lg font-bold text-primary mt-1">Rp 12.000</p>
-</div>
-<a class="w-full flex items-center justify-center gap-1.5 py-space-xs px-space-sm rounded-full bg-surface-container-low hover:bg-primary-container text-primary hover:text-on-primary font-label-md text-label-md transition-all" href="https://wa.me/6282134567890?text=Halo,%20saya%20tertarik%20dengan%20Piring%20Anyaman%20Bambu%20Lidi%20seharga%20Rp%2012.000%20dari%20Katalog%20SODO" rel="noopener noreferrer" target="_blank">
-<span class="material-symbols-outlined text-[16px]">chat</span>
-<span>Beli via WA</span>
-</a>
-</div>
-</div>
-<!-- Card 3: Wadah Buah Bambu Estetik -->
-<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-200 flex flex-col group">
-<div class="relative w-full aspect-square bg-surface-container overflow-hidden">
-<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Modern minimalist woven bamboo fruit bowl centerpiece holding green apples and tropical limes, elegant curve structure, warm wooden kitchen table backdrop, organic home decor aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuATjsaDPs_VwT3o7rOs5vvdw3cRu0VB_C3weWzGD5D5t5MBR0u2bF3I4dV5HT7lQIgBXtgMDPwgqMbY1ojofUCXv0orAaJduI2xy1oRHIAu7LwGq56E5hLJnNKE6V8mNMsLeN2-dAF85M9W0m02y-kWAwbcYOnW_dX2iq3sOgtcp9VbFuNxcyDLdrSVdc0o_ieVMTEMw2hWVeNgs3iO-gFfGdEiZIB8jwcjSgr7edN8"/>
-<span class="absolute top-2 left-2 px-2 py-0.5 rounded-full bg-surface/90 backdrop-blur-sm text-primary font-label-sm text-[11px] font-semibold">
-              Dekorasi Rumah
-            </span>
-</div>
-<div class="p-space-md flex flex-col flex-1 justify-between gap-space-sm">
-<div class="flex flex-col gap-1">
-<span class="font-body-sm text-[11px] text-on-surface-variant">Sentra Anyaman Grogol</span>
-<h3 class="font-title-md text-title-md text-on-surface font-semibold group-hover:text-primary transition-colors line-clamp-2">
-                Wadah Buah Bambu Estetik
-              </h3>
-<p class="font-title-lg text-title-lg font-bold text-primary mt-1">Rp 45.000</p>
-</div>
-<a class="w-full flex items-center justify-center gap-1.5 py-space-xs px-space-sm rounded-full bg-surface-container-low hover:bg-primary-container text-primary hover:text-on-primary font-label-md text-label-md transition-all" href="https://wa.me/6282134567890?text=Halo,%20saya%20tertarik%20dengan%20Wadah%20Buah%20Bambu%20Estetik%20seharga%20Rp%2045.000%20dari%20Katalog%20SODO" rel="noopener noreferrer" target="_blank">
-<span class="material-symbols-outlined text-[16px]">chat</span>
-<span>Beli via WA</span>
-</a>
-</div>
-</div>
-<!-- Card 4: Topi Caping Anyaman Petani -->
-<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-200 flex flex-col group">
-<div class="relative w-full aspect-square bg-surface-container overflow-hidden">
-<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Traditional conical farmer sun hat caping bambu meticulously woven from fine bamboo, authentic rural Indonesian agricultural hat hanging on a rustic wooden fence in a village farm, sunny day" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDh6UcyS6oHEGzzpEkFUH4AHwhQIBLLYQMzojlsneSlD95NEyPGze_3srL1rSpiScz7tguzSd9yGZbIkPSFI01dIU6lhhwanmE4Vi-GYZ9ekU9eDnvOi8GAwLJ49V8gSWbyfGwWX25tDLrRxLAly5cViRaEKVYG15a9fgTiTjd6BCqqNJSiGYXcPKdEh8sIkHRTTA-3y2tD4YBgYz0YZSMZKpxXBJFwRns08ltf9kP6"/>
-<span class="absolute top-2 left-2 px-2 py-0.5 rounded-full bg-surface/90 backdrop-blur-sm text-primary font-label-sm text-[11px] font-semibold">
-              Khas Paliyan
-            </span>
-</div>
-<div class="p-space-md flex flex-col flex-1 justify-between gap-space-sm">
-<div class="flex flex-col gap-1">
-<span class="font-body-sm text-[11px] text-on-surface-variant">Pengrajin Bambu Mulyo</span>
-<h3 class="font-title-md text-title-md text-on-surface font-semibold group-hover:text-primary transition-colors line-clamp-2">
-                Topi Caping Anyaman Petani
-              </h3>
-<p class="font-title-lg text-title-lg font-bold text-primary mt-1">Rp 20.000</p>
-</div>
-<a class="w-full flex items-center justify-center gap-1.5 py-space-xs px-space-sm rounded-full bg-surface-container-low hover:bg-primary-container text-primary hover:text-on-primary font-label-md text-label-md transition-all" href="https://wa.me/6282134567890?text=Halo,%20saya%20tertarik%20dengan%20Topi%20Caping%20Anyaman%20Petani%20seharga%20Rp%2020.000%20dari%20Katalog%20SODO" rel="noopener noreferrer" target="_blank">
-<span class="material-symbols-outlined text-[16px]">chat</span>
-<span>Beli via WA</span>
-</a>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- Sticky Bottom Purchase Bar for Mobile Screens -->
-<div class="lg:hidden fixed bottom-0 left-0 right-0 z-40 bg-surface/95 backdrop-blur-md p-space-sm px-margin-mobile shadow-[0_-4px_20px_rgba(0,0,0,0.08)] flex items-center justify-between gap-space-md">
-<div class="flex flex-col">
-<span class="font-label-sm text-[11px] text-on-surface-variant leading-none">Harga Pengrajin</span>
-<span class="font-title-lg text-title-lg font-bold text-primary leading-tight">Rp 35.000</span>
-</div>
-<a class="flex-1 flex items-center justify-center gap-2 bg-primary-container hover:bg-primary text-on-primary py-2.5 px-space-md rounded-full font-label-md text-label-md font-bold shadow-md transition-colors" href="https://wa.me/6282134567890?text=Halo%20Pengrajin%20Bambu%20Mulyo,%20saya%20tertarik%20membeli%20Anyaman%20Keranjang%20Besek%20Bambu%20Halus%20dari%20Katalog%20SODO" rel="noopener noreferrer" target="_blank">
-<span class="material-symbols-outlined text-[18px]">chat</span>
-<span>Beli via WhatsApp</span>
-</a>
-</div>
-<!-- Interactive JavaScript for Product Page Experience -->
-<script src="assets/js/detail.js"></script>
-</div></main><footer class="w-full bg-surface-container-low text-on-surface-variant pt-space-xl pb-space-lg" id="kontak">
-  <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="bg-surface-container-lowest rounded-2xl p-space-lg mb-space-xl flex flex-col md:flex-row items-center justify-between gap-space-lg shadow-[0_4px_20px_-2px_rgba(27,77,62,0.05)] border border-surface-container">
-      <div class="flex items-center gap-space-md">
-        <div class="w-12 h-12 rounded-full bg-primary-container text-on-primary flex items-center justify-center shrink-0">
-          <span class="material-symbols-outlined text-[24px]">storefront</span>
-        </div>
-        <div>
-          <h4 class="font-title-lg text-title-lg font-bold text-on-surface">Ingin Produk UMKM Anda Dipromosikan Gratis?</h4>
-          <p class="font-body-md text-body-md text-on-surface-variant">Hubungi admin sentra UMKM Kalurahan Sodo untuk mendaftarkan usaha lokal dan produk unggulan Anda.</p>
-        </div>
-      </div>
-      <a class="inline-flex items-center gap-space-xs bg-primary hover:bg-primary-container text-on-primary px-space-lg py-3 rounded-full font-label-md text-label-md transition-colors whitespace-nowrap shadow-[0_2px_8px_rgba(0,54,41,0.2)]" href="https://wa.me/6289503400939?text=Halo%20Admin%20Sodo,%20saya%20ingin%20mendaftarkan%20produk%20UMKM" rel="noopener noreferrer" target="_blank">
-        <span class="material-symbols-outlined text-[18px]">send</span>
-        <span>Daftar UMKM Sekarang</span>
-      </a>
-    </div>
-
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-space-xl pb-space-xl">
-      <div class="lg:col-span-5 flex flex-col gap-space-md">
+  </main>
+  <footer class="w-full bg-surface-container-low text-on-surface-variant pt-space-xl pb-space-lg" id="kontak">
+    <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
+      <div
+        class="bg-surface-container-lowest rounded-2xl p-space-lg mb-space-xl flex flex-col md:flex-row items-center justify-between gap-space-lg shadow-[0_4px_20px_-2px_rgba(27,77,62,0.05)] border border-surface-container">
         <div class="flex items-center gap-space-md">
-          <div class="flex items-center gap-space-xs">
-            <img alt="Logo Universitas Duta Bangsa Surakarta" class="h-10 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8W96sE-4zwgxnGBTgnPz4gY0hpB7genB-zrG49W67QhefUrokkyZh8gfkrgQftN3hfuAJHIxbPg3X79MBGenIfsrcMkuUj4He1oJMiJB3LSioaSoMRefNjoYOv6l6gNf5F4UheXKepEDSXzW1IPD_-L81ujdw6k3TJkSBree2sTRUzhEkTwkNbnepPsB7q3Ya0hrG3qIObEhhD1BO0cy8qgW5aEiO6RUnFrhPzgmd9cWSigneAVbQjQ"/>
-            <img alt="Logo Kalurahan Sodo" class="h-10 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsQEVw8BbjlxcukyCCVsnjUT_TFB1vke1mMRw_-S1ACV7-ho26u8fDhWhMmJiv7u1-mSGuBiU05iK9DRqUp0keFJV9h33tfzjIXYSsbkuBNeIO8uh9T98i7ewAlcdkcvHYAEBVpvk6N-TkQiKwZ1SbPvsQruRX1SnaUHKiY4KBIq88M8VFLv8RZnnMy3CZkOOg69cMi0dNN-IxXMw2cZpSDVmINo9b5UVEmpWwa_6nF46lpp4T0ytLsQ"/>
+          <div
+            class="w-12 h-12 rounded-full bg-primary-container text-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[24px]">storefront</span>
           </div>
-          <div class="flex flex-col">
-            <span class="font-headline-sm text-headline-sm font-bold text-primary tracking-tight">SODO UMKM DIGITAL</span>
-            <span class="font-label-sm text-label-sm text-secondary font-medium tracking-wide uppercase">Kalurahan Sodo • Paliyan</span>
+          <div>
+            <h4 class="font-title-lg text-title-lg font-bold text-on-surface">Ingin Produk UMKM Anda Dipromosikan
+              Gratis?</h4>
+            <p class="font-body-md text-body-md text-on-surface-variant">Hubungi admin sentra UMKM Kalurahan Sodo untuk
+              mendaftarkan usaha lokal dan produk unggulan Anda.</p>
           </div>
         </div>
-        <div class="flex flex-col gap-1">
-          <p class="font-title-md text-title-md font-semibold text-on-surface">Program Kerja KKN Universitas Duta Bangsa Surakarta</p>
-          <p class="font-body-sm text-body-sm text-secondary font-medium">Digitalisasi UMKM Kalurahan Sodo, Kapanewon Paliyan, Gunungkidul</p>
+        <a class="inline-flex items-center gap-space-xs bg-primary hover:bg-primary-container text-on-primary px-space-lg py-3 rounded-full font-label-md text-label-md transition-colors whitespace-nowrap shadow-[0_2px_8px_rgba(0,54,41,0.2)]"
+          href="https://wa.me/6289503400939?text=Halo%20Admin%20Sodo,%20saya%20ingin%20mendaftarkan%20produk%20UMKM"
+          rel="noopener noreferrer" target="_blank">
+          <span class="material-symbols-outlined text-[18px]">send</span>
+          <span>Daftar UMKM Sekarang</span>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-space-xl pb-space-xl">
+        <div class="lg:col-span-5 flex flex-col gap-space-md">
+          <div class="flex items-center gap-space-md">
+            <div class="flex items-center gap-space-xs">
+              <img alt="Logo Universitas Duta Bangsa Surakarta" class="h-10 w-auto object-contain"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8W96sE-4zwgxnGBTgnPz4gY0hpB7genB-zrG49W67QhefUrokkyZh8gfkrgQftN3hfuAJHIxbPg3X79MBGenIfsrcMkuUj4He1oJMiJB3LSioaSoMRefNjoYOv6l6gNf5F4UheXKepEDSXzW1IPD_-L81ujdw6k3TJkSBree2sTRUzhEkTwkNbnepPsB7q3Ya0hrG3qIObEhhD1BO0cy8qgW5aEiO6RUnFrhPzgmd9cWSigneAVbQjQ" />
+              <img alt="Logo Kalurahan Sodo" class="h-10 w-auto object-contain"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsQEVw8BbjlxcukyCCVsnjUT_TFB1vke1mMRw_-S1ACV7-ho26u8fDhWhMmJiv7u1-mSGuBiU05iK9DRqUp0keFJV9h33tfzjIXYSsbkuBNeIO8uh9T98i7ewAlcdkcvHYAEBVpvk6N-TkQiKwZ1SbPvsQruRX1SnaUHKiY4KBIq88M8VFLv8RZnnMy3CZkOOg69cMi0dNN-IxXMw2cZpSDVmINo9b5UVEmpWwa_6nF46lpp4T0ytLsQ" />
+            </div>
+            <div class="flex flex-col">
+              <span class="font-headline-sm text-headline-sm font-bold text-primary tracking-tight">SODO UMKM
+                DIGITAL</span>
+              <span class="font-label-sm text-label-sm text-secondary font-medium tracking-wide uppercase">Kalurahan
+                Sodo • Paliyan</span>
+            </div>
+          </div>
+          <div class="flex flex-col gap-1">
+            <p class="font-title-md text-title-md font-semibold text-on-surface">Program Kerja KKN Universitas Duta
+              Bangsa Surakarta</p>
+            <p class="font-body-sm text-body-sm text-secondary font-medium">Digitalisasi UMKM Kalurahan Sodo, Kapanewon
+              Paliyan, Gunungkidul</p>
+          </div>
+          <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">Platform digital promosi dan
+            etalase komersial pelaku UMKM, kerajinan perak, anyaman bambu, olahan pangan lokal, serta komoditas
+            pertanian unggulan warga Kalurahan Sodo, Kapanewon Paliyan, Kabupaten Gunungkidul.</p>
+          <div class="flex items-center gap-space-xs pt-space-xs">
+            <span
+              class="font-label-sm text-label-sm bg-surface-container px-space-sm py-space-xs rounded-full text-secondary font-semibold">Pemberdayaan
+              • Digitalisasi • Kemandirian</span>
+          </div>
         </div>
-        <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">Platform digital promosi dan etalase komersial pelaku UMKM, kerajinan perak, anyaman bambu, olahan pangan lokal, serta komoditas pertanian unggulan warga Kalurahan Sodo, Kapanewon Paliyan, Kabupaten Gunungkidul.</p>
-        <div class="flex items-center gap-space-xs pt-space-xs">
-          <span class="font-label-sm text-label-sm bg-surface-container px-space-sm py-space-xs rounded-full text-secondary font-semibold">Pemberdayaan • Digitalisasi • Kemandirian</span>
+
+        <div class="lg:col-span-3 flex flex-col gap-space-md">
+          <h4 class="font-title-md text-title-md font-bold text-on-surface tracking-tight">Navigasi Cepat</h4>
+          <ul class="flex flex-col gap-space-sm">
+            <li class="leading-none"><a
+                class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"
+                href="index.html">Beranda</a></li>
+            <li class="leading-none"><a
+                class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"
+                href="katalog.html">Katalog UMKM</a></li>
+            <li class="leading-none"><a
+                class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"
+                href="daftar-umkm.html">Daftar UMKM</a></li>
+            <li class="leading-none"><a
+                class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"
+                href="https://wa.me/6289503400939?text=Halo%20Admin%20Sodo,%20saya%20ingin%20mendaftarkan%20usaha"
+                target="_blank" rel="noopener noreferrer">Pendaftaran Usaha</a></li>
+            <li class="leading-none"><a
+                class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"
+                href="#kontak">Kontak &amp; WhatsApp</a></li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-4 flex flex-col gap-space-md">
+          <h4 class="font-title-md text-title-md font-bold text-on-surface tracking-tight">Layanan &amp; Pendataan UMKM
+          </h4>
+          <div class="flex flex-col gap-space-sm font-body-sm text-body-sm text-on-surface-variant">
+            <p class="flex items-start gap-space-xs">
+              <span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-0.5">store</span>
+              <span>Pusat Informasi &amp; Pemasaran Produk UMKM Sodo, Paliyan, Gunungkidul, D.I. Yogyakarta 55871</span>
+            </p>
+            <p class="flex items-center gap-space-xs">
+              <span class="material-symbols-outlined text-[18px] text-primary shrink-0">mail</span>
+              <a class="hover:text-primary transition-colors"
+                href="mailto:umkm@sodo-gunungkidul.desa.id">umkm@sodo-gunungkidul.desa.id</a>
+            </p>
+            <p class="flex items-center gap-space-xs">
+              <span class="material-symbols-outlined text-[18px] text-primary shrink-0">chat</span>
+              <a class="hover:text-primary transition-colors" href="https://wa.me/6289503400939" target="_blank"
+                rel="noopener noreferrer">WhatsApp Resmi: +6289503400939</a>
+            </p>
+          </div>
         </div>
       </div>
 
-      <div class="lg:col-span-3 flex flex-col gap-space-md">
-        <h4 class="font-title-md text-title-md font-bold text-on-surface tracking-tight">Navigasi Cepat</h4>
-        <ul class="flex flex-col gap-space-sm">
-          <li class="leading-none"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="index.html">Beranda</a></li>
-          <li class="leading-none"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="katalog.html">Katalog UMKM</a></li>
-          <li class="leading-none"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="daftar-umkm.html">Daftar UMKM</a></li>
-          <li class="leading-none"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="https://wa.me/6289503400939?text=Halo%20Admin%20Sodo,%20saya%20ingin%20mendaftarkan%20usaha" target="_blank" rel="noopener noreferrer">Pendaftaran Usaha</a></li>
-          <li class="leading-none"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#kontak">Kontak &amp; WhatsApp</a></li>
-        </ul>
-      </div>
-
-      <div class="lg:col-span-4 flex flex-col gap-space-md">
-        <h4 class="font-title-md text-title-md font-bold text-on-surface tracking-tight">Layanan &amp; Pendataan UMKM</h4>
-        <div class="flex flex-col gap-space-sm font-body-sm text-body-sm text-on-surface-variant">
-          <p class="flex items-start gap-space-xs">
-            <span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-0.5">store</span>
-            <span>Pusat Informasi &amp; Pemasaran Produk UMKM Sodo, Paliyan, Gunungkidul, D.I. Yogyakarta 55871</span>
-          </p>
-          <p class="flex items-center gap-space-xs">
-            <span class="material-symbols-outlined text-[18px] text-primary shrink-0">mail</span>
-            <a class="hover:text-primary transition-colors" href="mailto:umkm@sodo-gunungkidul.desa.id">umkm@sodo-gunungkidul.desa.id</a>
-          </p>
-          <p class="flex items-center gap-space-xs">
-            <span class="material-symbols-outlined text-[18px] text-primary shrink-0">chat</span>
-            <a class="hover:text-primary transition-colors" href="https://wa.me/6289503400939" target="_blank" rel="noopener noreferrer">WhatsApp Resmi: +6289503400939</a>
-          </p>
+      <div
+        class="pt-space-lg flex flex-col sm:flex-row items-center justify-between gap-space-md font-body-sm text-body-sm text-on-surface-variant border-t border-surface-container">
+        <p>© 2025 KKN Universitas Duta Bangsa Surakarta &amp; Sentra UMKM Kalurahan Sodo.</p>
+        <div class="flex items-center gap-space-md">
+          <a class="hover:text-primary transition-colors"
+            href="https://wa.me/6289503400939?text=Halo%20Admin%20Sodo,%20saya%20ingin%20mendaftarkan%20UMKM"
+            target="_blank" rel="noopener noreferrer">Pendaftaran UMKM</a>
+          <span class="text-outline-variant">•</span>
+          <a class="hover:text-primary transition-colors" href="https://wa.me/6289503400939" target="_blank"
+            rel="noopener noreferrer">Hubungi Pengelola</a>
         </div>
       </div>
     </div>
+  </footer>
+  <script src="assets/js/main.js"></script>`n
+</body>
 
-    <div class="pt-space-lg flex flex-col sm:flex-row items-center justify-between gap-space-md font-body-sm text-body-sm text-on-surface-variant border-t border-surface-container">
-      <p>© 2025 KKN Universitas Duta Bangsa Surakarta &amp; Sentra UMKM Kalurahan Sodo.</p>
-      <div class="flex items-center gap-space-md">
-        <a class="hover:text-primary transition-colors" href="https://wa.me/6289503400939?text=Halo%20Admin%20Sodo,%20saya%20ingin%20mendaftarkan%20UMKM" target="_blank" rel="noopener noreferrer">Pendaftaran UMKM</a>
-        <span class="text-outline-variant">•</span>
-        <a class="hover:text-primary transition-colors" href="https://wa.me/6289503400939" target="_blank" rel="noopener noreferrer">Hubungi Pengelola</a>
-      </div>
-    </div>
-  </div>
-</footer>
-<script src="assets/js/main.js"></script>`n</body></html>
+</html>
