@@ -1,0 +1,105 @@
+﻿/* Sodo Lestari Modern - Custom Polish Stylesheet */
+:root {
+  --color-primary: #003629;
+  --color-primary-container: #1b4d3e;
+  --color-secondary: #835425;
+  --color-surface: #f8f9ff;
+  --color-surface-container-low: #eff4ff;
+  --color-outline: #707974;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+}
+
+h1, h2, h3, .font-editorial {
+  font-family: 'Merriweather', Georgia, serif;
+}
+
+/* Custom Sleek Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f4fa;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c0c9c3;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #1b4d3e;
+}
+
+/* Card Elevation & Natural Layering according to Sodo Design System */
+.sodo-card {
+  background: #ffffff;
+  border-radius: 1rem;
+  border: 1px solid #e7dfd5;
+  box-shadow: 0 4px 20px -2px rgba(27, 77, 62, 0.05), 0 2px 6px -1px rgba(139, 90, 43, 0.04);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.sodo-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px -4px rgba(27, 77, 62, 0.12), 0 4px 12px -2px rgba(139, 90, 43, 0.06);
+}
+
+/* Modal animation */
+.modal-enter {
+  animation: modalFadeIn 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes modalFadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.96) translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+/* Toast Notification */
+#sodoToast {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 100;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  transform: translateY(100px);
+  opacity: 0;
+}
+
+#sodoToast.show {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+/* Line Clamp Utilities */
+.line-clamp-1 {
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
