@@ -81,8 +81,8 @@
 <!-- Metric Capsules -->
 <div class="flex items-center gap-space-sm bg-surface-container-lowest p-space-xs rounded-xl shadow-sm shrink-0">
 <div class="px-space-md py-space-xs text-center">
-<div class="font-headline-sm text-headline-sm font-bold text-primary">48</div>
-<div class="font-label-sm text-label-sm text-on-surface-variant font-medium">UMKM Terdata</div>
+<div class="font-headline-sm text-headline-sm font-bold text-primary">9</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant font-medium">UMKM di Katalog</div>
 </div>
 <div class="w-px h-8 bg-surface-container-highest"></div>
 <div class="px-space-md py-space-xs text-center">
@@ -102,14 +102,14 @@
 <div class="flex flex-col lg:flex-row gap-space-sm items-stretch">
 <div class="relative flex-1">
 <span class="material-symbols-outlined absolute left-space-md top-1/2 -translate-y-1/2 text-outline">search</span>
-<input class="w-full h-12 pl-12 pr-space-md rounded-xl bg-surface-container-low font-body-md text-on-surface placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest focus:shadow-[0_0_0_2px_#1b4d3e] transition-all" id="searchInput" placeholder="Cari nama UMKM, nama pemilik (misal: Maryanto), atau komoditas usaha..." type="text"/>
+<input class="w-full h-12 pl-12 pr-space-md rounded-xl bg-surface-container-low font-body-md text-on-surface placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest focus:shadow-[0_0_0_2px_#1b4d3e] transition-all" id="searchInput" placeholder="Cari nama UMKM, nama pemilik (misal: Warijo, Ngatirin), atau produk..." type="text"/>
 </div>
 <div class="flex items-center gap-space-xs shrink-0 overflow-x-auto pb-1 lg:pb-0">
 <label class="font-label-sm text-label-sm text-on-surface-variant whitespace-nowrap pl-space-xs">Urutkan:</label>
 <select class="h-12 px-space-md rounded-xl bg-surface-container-low text-on-surface font-label-md text-label-md focus:outline-none focus:bg-surface-container-lowest transition-colors" id="sortSelect">
-<option value="terbaru">Paling Baru Terverifikasi</option>
+<option value="default">Urutan Katalog</option>
 <option value="nama">Nama Usaha (A-Z)</option>
-<option value="kapasitas">Kapasitas Produksi Besar</option>
+<option value="padukuhan">Padukuhan (A-Z)</option>
 </select>
 </div>
 </div>
@@ -120,12 +120,12 @@
 <span>Padukuhan:</span>
 </div>
 <div class="flex flex-wrap items-center gap-space-xs" id="padukuhanFilter">
-<button class="filter-padukuhan active px-space-md py-1.5 rounded-full font-label-md text-label-md bg-primary-container text-on-primary transition-all" data-filter="all">Semua Padukuhan (48)</button>
-<button class="filter-padukuhan px-space-md py-1.5 rounded-full font-label-md text-label-md bg-surface-container-low text-on-surface-variant hover:bg-surface-container transition-all" data-filter="Sodo">Sodo (14)</button>
-<button class="filter-padukuhan px-space-md py-1.5 rounded-full font-label-md text-label-md bg-surface-container-low text-on-surface-variant hover:bg-surface-container transition-all" data-filter="Grogol">Grogol (11)</button>
-<button class="filter-padukuhan px-space-md py-1.5 rounded-full font-label-md text-label-md bg-surface-container-low text-on-surface-variant hover:bg-surface-container transition-all" data-filter="Jamburejo">Jamburejo (9)</button>
-<button class="filter-padukuhan px-space-md py-1.5 rounded-full font-label-md text-label-md bg-surface-container-low text-on-surface-variant hover:bg-surface-container transition-all" data-filter="Tambakrejo">Tambakrejo (8)</button>
-<button class="filter-padukuhan px-space-md py-1.5 rounded-full font-label-md text-label-md bg-surface-container-low text-on-surface-variant hover:bg-surface-container transition-all" data-filter="Pelem">Pelem (6)</button>
+<button class="filter-padukuhan active px-space-md py-1.5 rounded-full font-label-md text-label-md bg-primary-container text-on-primary transition-all" data-filter="all">Semua Padukuhan (9)</button>
+<button class="filter-padukuhan px-space-md py-1.5 rounded-full font-label-md text-label-md bg-surface-container-low text-on-surface-variant hover:bg-surface-container transition-all" data-filter="Sidorejo">Sidorejo (2)</button>
+<button class="filter-padukuhan px-space-md py-1.5 rounded-full font-label-md text-label-md bg-surface-container-low text-on-surface-variant hover:bg-surface-container transition-all" data-filter="Selorejo">Selorejo (2)</button>
+<button class="filter-padukuhan px-space-md py-1.5 rounded-full font-label-md text-label-md bg-surface-container-low text-on-surface-variant hover:bg-surface-container transition-all" data-filter="Tambakrejo">Tambakrejo (1)</button>
+<button class="filter-padukuhan px-space-md py-1.5 rounded-full font-label-md text-label-md bg-surface-container-low text-on-surface-variant hover:bg-surface-container transition-all" data-filter="Pelemgede">Pelemgede (3)</button>
+<button class="filter-padukuhan px-space-md py-1.5 rounded-full font-label-md text-label-md bg-surface-container-low text-on-surface-variant hover:bg-surface-container transition-all" data-filter="Belum Dikonfirmasi">Belum Dikonfirmasi (1)</button>
 </div>
 </div>
 <!-- Filter Row 2: Sektor Usaha -->
@@ -135,12 +135,9 @@
 <span>Sektor:</span>
 </div>
 <div class="flex flex-wrap items-center gap-space-xs" id="kategoriFilter">
-<button class="filter-cat active px-space-md py-1.5 rounded-full font-label-sm text-label-sm bg-primary text-on-primary transition-all" data-cat="all">Semua Sektor</button>
-<button class="filter-cat px-space-md py-1.5 rounded-full font-label-sm text-label-sm bg-surface-container-low text-on-surface-variant hover:bg-surface-container transition-all" data-cat="Kerajinan Bambu">Anyaman &amp; Bambu</button>
-<button class="filter-cat px-space-md py-1.5 rounded-full font-label-sm text-label-sm bg-surface-container-low text-on-surface-variant hover:bg-surface-container transition-all" data-cat="Kuliner Tradisional">Kuliner &amp; Tiwul</button>
-<button class="filter-cat px-space-md py-1.5 rounded-full font-label-sm text-label-sm bg-surface-container-low text-on-surface-variant hover:bg-surface-container transition-all" data-cat="Kriya Perak &amp; Kayu">Kriya Kulit, Perak &amp; Kayu</button>
-<button class="filter-cat px-space-md py-1.5 rounded-full font-label-sm text-label-sm bg-surface-container-low text-on-surface-variant hover:bg-surface-container transition-all" data-cat="Pertanian &amp; Madu">Pertanian &amp; Madu Klanceng</button>
-<button class="filter-cat px-space-md py-1.5 rounded-full font-label-sm text-label-sm bg-surface-container-low text-on-surface-variant hover:bg-surface-container transition-all" data-cat="Olahan Pangan">Minyak Kelapa &amp; Olahan Pangan</button>
+<button class="filter-cat active px-space-md py-1.5 rounded-full font-label-sm text-label-sm bg-primary text-on-primary transition-all" data-cat="all">Semua Sektor (9)</button>
+<button class="filter-cat px-space-md py-1.5 rounded-full font-label-sm text-label-sm bg-surface-container-low text-on-surface-variant hover:bg-surface-container transition-all" data-cat="Kerajinan">Kerajinan (8)</button>
+<button class="filter-cat px-space-md py-1.5 rounded-full font-label-sm text-label-sm bg-surface-container-low text-on-surface-variant hover:bg-surface-container transition-all" data-cat="Kuliner">Kuliner (1)</button>
 </div>
 </div>
 </div>
@@ -186,378 +183,517 @@
 <div class="flex items-center justify-between py-space-sm mb-space-md text-on-surface-variant font-body-sm text-body-sm">
 <div class="flex items-center gap-space-xs">
 <span>Menampilkan</span>
-<strong class="text-primary font-title-md" id="visibleCount">6</strong>
-<span>profil UMKM aktif terverifikasi</span>
+<strong class="text-primary font-title-md" id="visibleCount">9</strong>
+<span>profil UMKM sesuai Katalog UMKM</span>
 </div>
 <div class="hidden sm:flex items-center gap-space-xs text-secondary font-label-sm">
-<span class="material-symbols-outlined text-[16px]">verified</span>
-<span>Legalitas NIB &amp; P-IRT tervalidasi KKN UDB</span>
+<span class="material-symbols-outlined text-[16px]">sync</span>
+<span>Data diselaraskan dengan Katalog UMKM Sodo</span>
 </div>
 </div>
 <!-- UMKM Directory Grid -->
 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-lg" id="umkmGrid">
-<!-- CARD 1: Anyaman Bambu Berkah Mulyo -->
-<article class="umkm-card flex flex-col bg-surface-container-lowest rounded-2xl overflow-hidden shadow-[0_4px_20px_-2px_rgba(27,77,62,0.06)] hover:shadow-[0_12px_28px_-4px_rgba(27,77,62,0.12)] transition-all duration-300 group hover:-translate-y-1" data-kategori="Kerajinan Bambu" data-keywords="maryanto berkah mulyo anyaman bambu besek hampers keranjang grogol" data-padukuhan="Grogol">
-<!-- Media Showcase with Visual Chips -->
+<!-- CARD 1: Adi Silver -->
+<article class="umkm-card flex flex-col bg-surface-container-lowest rounded-2xl overflow-hidden shadow-[0_4px_20px_-2px_rgba(27,77,62,0.06)] hover:shadow-[0_12px_28px_-4px_rgba(27,77,62,0.12)] transition-all duration-300 group hover:-translate-y-1" data-kategori="Kerajinan" data-keywords="adi silver selorejo kerajinan perak aksesoris" data-padukuhan="Selorejo">
 <div class="relative w-full h-56 overflow-hidden bg-surface-container">
-<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Indonesian bamboo artisan weaving intricate decorative baskets and traditional besek in a sunny rural workshop in Sodo village Yogyakarta with natural warm earth tones and craft tools" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtfVUN_2eGatKa_KNxkJHnsqhQCHzNFWETF3EkjSvC6HKi9XOK0Q_kM7nuE8rxYUbEw5IG_L3FzD26T9o2KCD0MxKaE0XT9G6hXmNKXSF8ui7yEelhHE-mqCzMIZy3EDweXI2IejHIdqQYiplCP9hIsRstSGmFCzOUlx4LCkBh7POxrurGQgecO18TUtacZMxmCQPkRJGdKCuCILHNlOp161WHDQ6pSsZn6pQ-ZObq"/>
-<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/10 to-transparent"></div>
+<img class="umkm-card-img w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Produk Adi Silver dari Selorejo" src="assets/images/adisilver.png"/>
+<div class="umkm-img-fallback hidden absolute inset-0 flex-col items-center justify-center gap-1 text-on-surface-variant pb-10">
+<span class="material-symbols-outlined text-4xl">image_not_supported</span>
+<span class="font-label-sm text-label-sm">Foto produk belum tersedia</span>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/10 to-transparent pointer-events-none"></div>
 <div class="absolute top-space-sm left-space-sm flex flex-wrap gap-space-xs">
-<span class="px-space-sm py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-secondary font-label-sm text-label-sm font-bold shadow-sm">Kerajinan Bambu</span>
-<span class="px-space-sm py-1 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm shadow-sm flex items-center gap-1">
-<span class="material-symbols-outlined text-[14px]">verified</span> NIB Aktif
-              </span>
+<span class="px-space-sm py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-secondary font-label-sm text-label-sm font-bold shadow-sm">Kerajinan</span>
 </div>
 <div class="absolute bottom-space-sm left-space-md right-space-md text-on-primary">
 <div class="flex items-center gap-space-xs font-label-sm text-label-sm text-secondary-fixed">
-<span class="material-symbols-outlined text-[16px]">person</span>
-<span>Bapak Maryanto</span>
+<span class="material-symbols-outlined text-[16px]">storefront</span>
+<span>Adi Silver</span>
 </div>
-<h3 class="font-headline-sm text-headline-sm font-bold leading-tight">Anyaman Bambu Berkah Mulyo</h3>
+<h3 class="font-headline-sm text-headline-sm font-bold leading-tight">Adi Silver</h3>
 </div>
 </div>
-<!-- Card Body -->
 <div class="p-space-md flex flex-col flex-1 justify-between gap-space-md">
 <div class="flex flex-col gap-space-sm">
-<!-- Location Tag -->
 <div class="flex items-start gap-space-xs font-body-sm text-body-sm text-on-surface-variant">
 <span class="material-symbols-outlined text-[18px] text-secondary shrink-0 mt-0.5">location_on</span>
-<span>RT 05 / RW 02, Padukuhan Grogol, Kalurahan Sodo</span>
+<span>Padukuhan Selorejo</span>
 </div>
-<!-- Brief Story & Operational Specs -->
-<p class="font-body-md text-body-md text-on-surface leading-relaxed">Penyedia anyaman bambu apus dan wulung kualitas premium. Spesialis besek kenduri halus, wadah hampers lebaran modern, serta kap lampu interior rumah etnik.</p>
-<!-- Production Stat Badge -->
+<p class="font-body-md text-body-md text-on-surface leading-relaxed">Produk kerajinan Adi Silver dari Padukuhan Selorejo.</p>
 <div class="bg-surface-container-low p-space-sm rounded-xl flex items-center justify-between text-on-surface-variant font-body-sm">
 <div>
-<span class="text-label-sm text-outline block">Kapasitas Bulanan</span>
-<strong class="text-primary font-title-md">1.200 - 1.500 pcs</strong>
+<span class="text-label-sm text-outline block">Kategori</span>
+<strong class="text-primary font-title-md">Kerajinan</strong>
 </div>
 <div class="text-right">
-<span class="text-label-sm text-outline block">Pengalaman</span>
-<strong class="text-on-surface font-title-md">14 Tahun</strong>
+<span class="text-label-sm text-outline block">Harga</span>
+<strong class="text-on-surface font-title-md">Hubungi Penjual</strong>
 </div>
 </div>
-<!-- Produced Products List -->
 <div class="flex flex-col gap-1.5 pt-space-xs">
 <span class="font-label-sm text-label-sm text-secondary uppercase font-semibold">Produk Utama:</span>
 <div class="flex flex-wrap gap-1.5">
-<span class="bg-surface-container px-space-sm py-1 rounded-md text-on-surface font-label-sm text-label-sm">Besek Kenduri Halus</span>
-<span class="bg-surface-container px-space-sm py-1 rounded-md text-on-surface font-label-sm text-label-sm">Keranjang Hampers</span>
-<span class="bg-surface-container px-space-sm py-1 rounded-md text-on-surface font-label-sm text-label-sm">Tudung Saji Bambu</span>
-<span class="bg-surface-container px-space-sm py-1 rounded-md text-on-surface font-label-sm text-label-sm">Kap Lampu Etnik</span>
+<span class="bg-surface-container px-space-sm py-1 rounded-md text-on-surface font-label-sm text-label-sm">Adi Silver</span>
 </div>
 </div>
 </div>
-<!-- Actions Bar -->
 <div class="flex flex-col gap-space-xs pt-space-sm border-t border-surface-container-high/60">
-<a class="w-full py-2.5 px-space-md rounded-xl bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md flex items-center justify-center gap-space-xs transition-all shadow-[0_2px_8px_rgba(27,77,62,0.18)]" href="https://wa.me/6281392817263?text=Halo%20Bapak%20Maryanto,%20saya%20tertarik%20dengan%20produk%20Anyaman%20Bambu%20Berkah%20Mulyo%20di%20SODO%20UMKM" rel="noopener noreferrer" target="_blank">
+<a class="w-full py-2.5 px-space-md rounded-xl bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md flex items-center justify-center gap-space-xs transition-all shadow-[0_2px_8px_rgba(27,77,62,0.18)]" href="https://wa.me/6289503400939?text=Halo,%20saya%20ingin%20memesan%20Adi%20Silver%20dari%20Adi%20Silver%20melalui%20Daftar%20UMKM%20Sodo." rel="noopener noreferrer" target="_blank">
 <span class="material-symbols-outlined text-[18px]">chat</span>
-<span>Hubungi Pemilik UMKM (WA)</span>
+<span>Hubungi via WhatsApp</span>
 </a>
-<button class="w-full py-2 px-space-md rounded-xl bg-surface-container-low hover:bg-surface-container text-primary font-label-md text-label-md flex items-center justify-center gap-space-xs transition-colors" type="button">
-<span>Lihat Semua Produk UMKM Ini</span>
+<a class="w-full py-2 px-space-md rounded-xl bg-surface-container-low hover:bg-surface-container text-primary font-label-md text-label-md flex items-center justify-center gap-space-xs transition-colors" href="katalog.html?q=Adi%20Silver">
+<span>Lihat di Katalog UMKM</span>
 <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
-</button>
+</a>
 </div>
 </div>
 </article>
-<!-- CARD 2: Tiwul & Olahan Singkong Srikandi -->
-<article class="umkm-card flex flex-col bg-surface-container-lowest rounded-2xl overflow-hidden shadow-[0_4px_20px_-2px_rgba(27,77,62,0.06)] hover:shadow-[0_12px_28px_-4px_rgba(27,77,62,0.12)] transition-all duration-300 group hover:-translate-y-1" data-kategori="Kuliner Tradisional" data-keywords="siti rohmah tiwul srikandi singkong gatot getuk krispi sodo kuliner pangan" data-padukuhan="Sodo">
-<!-- Media Showcase -->
+<!-- CARD 2: ArifCraft -->
+<article class="umkm-card flex flex-col bg-surface-container-lowest rounded-2xl overflow-hidden shadow-[0_4px_20px_-2px_rgba(27,77,62,0.06)] hover:shadow-[0_12px_28px_-4px_rgba(27,77,62,0.12)] transition-all duration-300 group hover:-translate-y-1" data-kategori="Kerajinan" data-keywords="arifcraft kerajinan tambakrejo kerajinan tangan" data-padukuhan="Tambakrejo">
 <div class="relative w-full h-56 overflow-hidden bg-surface-container">
-<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Traditional Indonesian dried cassava dish Tiwul and Gatot displayed in rustic clay bowl with shredded coconut and brown palm sugar natural artisan culinary photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDd4jFnyDDJ8_9bsyq0n4EKOBw4NdQcHQg71HAhrqsAgkTSfn0tBGOSoMnD6ESHd8wKm-_-zGPbEiOCBiLk3onnFhj9wOGGrkMwG0SlL631DVEE8pPauYr3zvfiqelWKp2wrtwAIQcbAslNQsld_iDsO5E3R6yidCJaFDxIk-hCe8fjEQXkIKxO4GJE9x-0MztDsSmrZxW1xQBvs5BYyWTCJr6N3dchgDY9wDE1p82n"/>
-<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/10 to-transparent"></div>
+<img class="umkm-card-img w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Produk kerajinan ArifCraft dari Tambakrejo" src="assets/images/arifcraft.png"/>
+<div class="umkm-img-fallback hidden absolute inset-0 flex-col items-center justify-center gap-1 text-on-surface-variant pb-10">
+<span class="material-symbols-outlined text-4xl">image_not_supported</span>
+<span class="font-label-sm text-label-sm">Foto produk belum tersedia</span>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/10 to-transparent pointer-events-none"></div>
 <div class="absolute top-space-sm left-space-sm flex flex-wrap gap-space-xs">
-<span class="px-space-sm py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-tertiary font-label-sm text-label-sm font-bold shadow-sm">Kuliner Tradisional</span>
-<span class="px-space-sm py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm shadow-sm flex items-center gap-1 font-semibold">
-<span class="material-symbols-outlined text-[14px]">format_image_left</span> P-IRT &amp; Halal
-              </span>
+<span class="px-space-sm py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-secondary font-label-sm text-label-sm font-bold shadow-sm">Kerajinan</span>
 </div>
 <div class="absolute bottom-space-sm left-space-md right-space-md text-on-primary">
 <div class="flex items-center gap-space-xs font-label-sm text-label-sm text-secondary-fixed">
-<span class="material-symbols-outlined text-[16px]">person</span>
-<span>Ibu Siti Rohmah</span>
+<span class="material-symbols-outlined text-[16px]">storefront</span>
+<span>ArifCraft</span>
 </div>
-<h3 class="font-headline-sm text-headline-sm font-bold leading-tight">Tiwul &amp; Singkong Srikandi</h3>
+<h3 class="font-headline-sm text-headline-sm font-bold leading-tight">ArifCraft</h3>
 </div>
 </div>
-<!-- Card Body -->
 <div class="p-space-md flex flex-col flex-1 justify-between gap-space-md">
 <div class="flex flex-col gap-space-sm">
 <div class="flex items-start gap-space-xs font-body-sm text-body-sm text-on-surface-variant">
 <span class="material-symbols-outlined text-[18px] text-secondary shrink-0 mt-0.5">location_on</span>
-<span>Padukuhan Sodo RT 02 / RW 01, Paliyan, Gunungkidul</span>
+<span>Padukuhan Tambakrejo</span>
 </div>
-<p class="font-body-md text-body-md text-on-surface leading-relaxed">Produksi kuliner khas legendaris Gunungkidul dengan kemasan kedap udara higienis. Tiwul manis instan gula jawa, gatot kering fermentasi alami, dan camilan getuk krispi renyah.</p>
+<p class="font-body-md text-body-md text-on-surface leading-relaxed">Produk kerajinan ArifCraft dari Padukuhan Tambakrejo dengan berbagai hasil karya kerajinan.</p>
 <div class="bg-surface-container-low p-space-sm rounded-xl flex items-center justify-between text-on-surface-variant font-body-sm">
 <div>
-<span class="text-label-sm text-outline block">Kapasitas Harian</span>
-<strong class="text-primary font-title-md">150 - 200 Pack</strong>
+<span class="text-label-sm text-outline block">Kategori</span>
+<strong class="text-primary font-title-md">Kerajinan</strong>
 </div>
 <div class="text-right">
-<span class="text-label-sm text-outline block">Sertifikasi</span>
-<strong class="text-on-surface font-title-md">P-IRT &amp; Halal MUI</strong>
+<span class="text-label-sm text-outline block">Harga</span>
+<strong class="text-on-surface font-title-md">Hubungi Penjual</strong>
 </div>
 </div>
 <div class="flex flex-col gap-1.5 pt-space-xs">
 <span class="font-label-sm text-label-sm text-secondary uppercase font-semibold">Produk Utama:</span>
 <div class="flex flex-wrap gap-1.5">
-<span class="bg-surface-container px-space-sm py-1 rounded-md text-on-surface font-label-sm text-label-sm">Tiwul Instan Gula Jawa</span>
-<span class="bg-surface-container px-space-sm py-1 rounded-md text-on-surface font-label-sm text-label-sm">Gatot Kering Manis</span>
-<span class="bg-surface-container px-space-sm py-1 rounded-md text-on-surface font-label-sm text-label-sm">Getuk Goreng Crispy</span>
-<span class="bg-surface-container px-space-sm py-1 rounded-md text-on-surface font-label-sm text-label-sm">Tepung Mocaf Sodo</span>
+<span class="bg-surface-container px-space-sm py-1 rounded-md text-on-surface font-label-sm text-label-sm">ArifCraft</span>
 </div>
 </div>
 </div>
 <div class="flex flex-col gap-space-xs pt-space-sm border-t border-surface-container-high/60">
-<a class="w-full py-2.5 px-space-md rounded-xl bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md flex items-center justify-center gap-space-xs transition-all shadow-[0_2px_8px_rgba(27,77,62,0.18)]" href="https://wa.me/6282145678901?text=Halo%20Ibu%20Siti%20Rohmah,%20saya%20ingin%20memesan%20olahan%20Tiwul%20Srikandi%20dari%20Kalurahan%20Sodo" rel="noopener noreferrer" target="_blank">
+<a class="w-full py-2.5 px-space-md rounded-xl bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md flex items-center justify-center gap-space-xs transition-all shadow-[0_2px_8px_rgba(27,77,62,0.18)]" href="https://wa.me/6289503400939?text=Halo,%20saya%20ingin%20memesan%20ArifCraft%20dari%20ArifCraft%20melalui%20Daftar%20UMKM%20Sodo." rel="noopener noreferrer" target="_blank">
 <span class="material-symbols-outlined text-[18px]">chat</span>
-<span>Hubungi Pemilik UMKM (WA)</span>
+<span>Hubungi via WhatsApp</span>
 </a>
-<button class="w-full py-2 px-space-md rounded-xl bg-surface-container-low hover:bg-surface-container text-primary font-label-md text-label-md flex items-center justify-center gap-space-xs transition-colors" type="button">
-<span>Lihat Semua Produk UMKM Ini</span>
+<a class="w-full py-2 px-space-md rounded-xl bg-surface-container-low hover:bg-surface-container text-primary font-label-md text-label-md flex items-center justify-center gap-space-xs transition-colors" href="katalog.html?q=ArifCraft">
+<span>Lihat di Katalog UMKM</span>
 <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
-</button>
+</a>
 </div>
 </div>
 </article>
-<!-- CARD 3: Kriya Perak & Kayu Sanggar Seni Sodo -->
-<article class="umkm-card flex flex-col bg-surface-container-lowest rounded-2xl overflow-hidden shadow-[0_4px_20px_-2px_rgba(27,77,62,0.06)] hover:shadow-[0_12px_28px_-4px_rgba(27,77,62,0.12)] transition-all duration-300 group hover:-translate-y-1" data-kategori="Kriya Perak &amp; Kayu" data-keywords="suharjo sanggar seni sodo kriya perak filigree kayu ukir kerajinan sodo" data-padukuhan="Sodo">
-<!-- Media Showcase -->
+<!-- CARD 3: Sangkar Burung Pak Warijo -->
+<article class="umkm-card flex flex-col bg-surface-container-lowest rounded-2xl overflow-hidden shadow-[0_4px_20px_-2px_rgba(27,77,62,0.06)] hover:shadow-[0_12px_28px_-4px_rgba(27,77,62,0.12)] transition-all duration-300 group hover:-translate-y-1" data-kategori="Kerajinan" data-keywords="sangkar burung pak warijo selorejo kerajinan sangkar burung" data-padukuhan="Selorejo">
 <div class="relative w-full h-56 overflow-hidden bg-surface-container">
-<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Indonesian master silversmith handcrafting intricate silver filigree jewelry and wood carving in classic Javanese artisan studio warm directional sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpvDF7EK-GzW3eziaQycCRLHaC1aEDmqye2lwk3PXIgS8EPWyVq_vMfMUBlNyO8IAWCcgbzo8izzWLLISNqvHScZGlkqGeI0sousabNuPE3U5BmBOWuQiTRz2zTP2sNGA8Lu4_4ZigPQvi5lqo9F0sLaInAgR9xgrbog_3PSsE-uW_8yR89D-ECD3ohJP6cp0xNWikI1WkkdpQ5n9VlXsKxBUMBOrbHM-URvbA8xB8"/>
-<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/10 to-transparent"></div>
+<img class="umkm-card-img w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Sangkar burung hasil kerajinan Pak Warijo dari Selorejo" src="assets/images/sangkarburung.png"/>
+<div class="umkm-img-fallback hidden absolute inset-0 flex-col items-center justify-center gap-1 text-on-surface-variant pb-10">
+<span class="material-symbols-outlined text-4xl">image_not_supported</span>
+<span class="font-label-sm text-label-sm">Foto produk belum tersedia</span>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/10 to-transparent pointer-events-none"></div>
 <div class="absolute top-space-sm left-space-sm flex flex-wrap gap-space-xs">
-<span class="px-space-sm py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-primary font-label-sm text-label-sm font-bold shadow-sm">Kriya Perak &amp; Kayu</span>
-<span class="px-space-sm py-1 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm shadow-sm flex items-center gap-1">
-<span class="material-symbols-outlined text-[14px]">award_star</span> Warisan Sodo
-              </span>
+<span class="px-space-sm py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-secondary font-label-sm text-label-sm font-bold shadow-sm">Kerajinan</span>
 </div>
 <div class="absolute bottom-space-sm left-space-md right-space-md text-on-primary">
 <div class="flex items-center gap-space-xs font-label-sm text-label-sm text-secondary-fixed">
 <span class="material-symbols-outlined text-[16px]">person</span>
-<span>Bapak Suharjo</span>
+<span>Pak Warijo</span>
 </div>
-<h3 class="font-headline-sm text-headline-sm font-bold leading-tight">Kriya &amp; Perak Sanggar Sodo</h3>
+<h3 class="font-headline-sm text-headline-sm font-bold leading-tight">Sangkar Burung</h3>
 </div>
 </div>
-<!-- Card Body -->
 <div class="p-space-md flex flex-col flex-1 justify-between gap-space-md">
 <div class="flex flex-col gap-space-sm">
 <div class="flex items-start gap-space-xs font-body-sm text-body-sm text-on-surface-variant">
 <span class="material-symbols-outlined text-[18px] text-secondary shrink-0 mt-0.5">location_on</span>
-<span>Sentra Kerajinan Padukuhan Sodo, Kapanewon Paliyan</span>
+<span>Padukuhan Selorejo</span>
 </div>
-<p class="font-body-md text-body-md text-on-surface leading-relaxed">Pengrajin perak bakar dan filigri legendaris Kalurahan Sodo yang memadukan kriya logam dengan ukiran kayu jati limbah berkualitas tinggi. Menerima pesanan cinderamata dan custom perhiasan.</p>
+<p class="font-body-md text-body-md text-on-surface leading-relaxed">Sangkar burung hasil kerajinan Pak Warijo yang dibuat dengan keterampilan dan ketelitian.</p>
 <div class="bg-surface-container-low p-space-sm rounded-xl flex items-center justify-between text-on-surface-variant font-body-sm">
 <div>
-<span class="text-label-sm text-outline block">Sistem Order</span>
-<strong class="text-primary font-title-md">Ready &amp; Pre-Order</strong>
+<span class="text-label-sm text-outline block">Kategori</span>
+<strong class="text-primary font-title-md">Kerajinan</strong>
 </div>
 <div class="text-right">
-<span class="text-label-sm text-outline block">Tenaga Kerja</span>
-<strong class="text-on-surface font-title-md">8 Pengrajin Lokal</strong>
+<span class="text-label-sm text-outline block">Harga</span>
+<strong class="text-on-surface font-title-md">Hubungi Penjual</strong>
 </div>
 </div>
 <div class="flex flex-col gap-1.5 pt-space-xs">
 <span class="font-label-sm text-label-sm text-secondary uppercase font-semibold">Produk Utama:</span>
 <div class="flex flex-wrap gap-1.5">
-<span class="bg-surface-container px-space-sm py-1 rounded-md text-on-surface font-label-sm text-label-sm">Bros Perak Filigree</span>
-<span class="bg-surface-container px-space-sm py-1 rounded-md text-on-surface font-label-sm text-label-sm">Cincin Perak Tempa</span>
-<span class="bg-surface-container px-space-sm py-1 rounded-md text-on-surface font-label-sm text-label-sm">Plakat Kayu Jati Ukir</span>
-<span class="bg-surface-container px-space-sm py-1 rounded-md text-on-surface font-label-sm text-label-sm">Miniatur Candi Logam</span>
+<span class="bg-surface-container px-space-sm py-1 rounded-md text-on-surface font-label-sm text-label-sm">Sangkar Burung</span>
 </div>
 </div>
 </div>
 <div class="flex flex-col gap-space-xs pt-space-sm border-t border-surface-container-high/60">
-<a class="w-full py-2.5 px-space-md rounded-xl bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md flex items-center justify-center gap-space-xs transition-all shadow-[0_2px_8px_rgba(27,77,62,0.18)]" href="https://wa.me/6287839120488?text=Halo%20Bapak%20Suharjo,%20saya%20ingin%20konsultasi%20pemesanan%20kriya%20perak%20dan%20kayu%20Sanggar%20Seni%20Sodo" rel="noopener noreferrer" target="_blank">
+<a class="w-full py-2.5 px-space-md rounded-xl bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md flex items-center justify-center gap-space-xs transition-all shadow-[0_2px_8px_rgba(27,77,62,0.18)]" href="https://wa.me/6289503400939?text=Halo,%20saya%20ingin%20memesan%20Sangkar%20Burung%20dari%20Pak%20Warijo%20melalui%20Daftar%20UMKM%20Sodo." rel="noopener noreferrer" target="_blank">
 <span class="material-symbols-outlined text-[18px]">chat</span>
-<span>Hubungi Pemilik UMKM (WA)</span>
+<span>Hubungi via WhatsApp</span>
 </a>
-<button class="w-full py-2 px-space-md rounded-xl bg-surface-container-low hover:bg-surface-container text-primary font-label-md text-label-md flex items-center justify-center gap-space-xs transition-colors" type="button">
-<span>Lihat Semua Produk UMKM Ini</span>
+<a class="w-full py-2 px-space-md rounded-xl bg-surface-container-low hover:bg-surface-container text-primary font-label-md text-label-md flex items-center justify-center gap-space-xs transition-colors" href="katalog.html?q=Sangkar%20Burung">
+<span>Lihat di Katalog UMKM</span>
 <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
-</button>
+</a>
 </div>
 </div>
 </article>
-<!-- CARD 4: Kelompok Tani Madu Guyub Rukun -->
-<article class="umkm-card flex flex-col bg-surface-container-lowest rounded-2xl overflow-hidden shadow-[0_4px_20px_-2px_rgba(27,77,62,0.06)] hover:shadow-[0_12px_28px_-4px_rgba(27,77,62,0.12)] transition-all duration-300 group hover:-translate-y-1" data-kategori="Pertanian &amp; Madu" data-keywords="dwi nugroho guyub rukun madu klanceng propolis lebah trigona jamburejo pertanian" data-padukuhan="Jamburejo">
-<!-- Media Showcase -->
+<!-- CARD 4: Harmony Silver -->
+<article class="umkm-card flex flex-col bg-surface-container-lowest rounded-2xl overflow-hidden shadow-[0_4px_20px_-2px_rgba(27,77,62,0.06)] hover:shadow-[0_12px_28px_-4px_rgba(27,77,62,0.12)] transition-all duration-300 group hover:-translate-y-1" data-kategori="Kerajinan" data-keywords="harmony silver perhiasan aksesoris perak pelemgede" data-padukuhan="Pelemgede">
 <div class="relative w-full h-56 overflow-hidden bg-surface-container">
-<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Pure stingless bee Trigona Klanceng honey harvested directly in amber glass bottles surrounded by lush tropical karst vegetation of Gunungkidul warm golden glow" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmaNyTmmzQPgHQ1WBM9-lvmX4T7a5oOUZG0lBvnPojsk5ItEnGQCmrUcRcNw4RrE2TWkCmnNkb_StodZ79gesyTrWS2CcKQ6B96DLMYLvAzZvr8Sra_BjOd8Ee_GqtxgZHEY0pBAaC37w-GjYcuPXWGvO4tLuspDR7pANOvIcJQ_3KJ-fIM44JXP8YYmqgwss_ZW_NUF1P9ich6Qtoiv86ZzWzKHqfm9ZK9t4JijNo"/>
-<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/10 to-transparent"></div>
+<img class="umkm-card-img w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Produk Harmony Silver" src="assets/images/harmonysilver.png"/>
+<div class="umkm-img-fallback hidden absolute inset-0 flex-col items-center justify-center gap-1 text-on-surface-variant pb-10">
+<span class="material-symbols-outlined text-4xl">image_not_supported</span>
+<span class="font-label-sm text-label-sm">Foto produk belum tersedia</span>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/10 to-transparent pointer-events-none"></div>
 <div class="absolute top-space-sm left-space-sm flex flex-wrap gap-space-xs">
-<span class="px-space-sm py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-secondary font-label-sm text-label-sm font-bold shadow-sm">Pertanian &amp; Madu</span>
-<span class="px-space-sm py-1 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm shadow-sm flex items-center gap-1">
-<span class="material-symbols-outlined text-[14px]">eco</span> 100% Organik
-              </span>
+<span class="px-space-sm py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-secondary font-label-sm text-label-sm font-bold shadow-sm">Kerajinan</span>
 </div>
 <div class="absolute bottom-space-sm left-space-md right-space-md text-on-primary">
 <div class="flex items-center gap-space-xs font-label-sm text-label-sm text-secondary-fixed">
-<span class="material-symbols-outlined text-[16px]">person</span>
-<span>Bapak Dwi Nugroho</span>
+<span class="material-symbols-outlined text-[16px]">storefront</span>
+<span>Harmony Silver</span>
 </div>
-<h3 class="font-headline-sm text-headline-sm font-bold leading-tight">Madu Klanceng Guyub Rukun</h3>
+<h3 class="font-headline-sm text-headline-sm font-bold leading-tight">Harmony Silver</h3>
 </div>
 </div>
-<!-- Card Body -->
 <div class="p-space-md flex flex-col flex-1 justify-between gap-space-md">
 <div class="flex flex-col gap-space-sm">
 <div class="flex items-start gap-space-xs font-body-sm text-body-sm text-on-surface-variant">
 <span class="material-symbols-outlined text-[18px] text-secondary shrink-0 mt-0.5">location_on</span>
-<span>Padukuhan Jamburejo RT 03 / RW 01, Kalurahan Sodo</span>
+<span>Padukuhan Pelemgede</span>
 </div>
-<p class="font-body-md text-body-md text-on-surface leading-relaxed">Budidaya lebah tanpa sengat (Trigona / Klanceng) di kawasan kebun buah dan hutan rakyat Jamburejo. Menghasilkan madu murni dengan kadar asam manis alami kaya antioksidan dan propolis pekat.</p>
+<p class="font-body-md text-body-md text-on-surface leading-relaxed">Menyediakan berbagai produk kerajinan perak dengan desain menarik dan detail pengerjaan yang indah.</p>
 <div class="bg-surface-container-low p-space-sm rounded-xl flex items-center justify-between text-on-surface-variant font-body-sm">
 <div>
-<span class="text-label-sm text-outline block">Kapasitas Panen</span>
-<strong class="text-primary font-title-md">60 - 80 Liter / Bln</strong>
+<span class="text-label-sm text-outline block">Kategori</span>
+<strong class="text-primary font-title-md">Kerajinan</strong>
 </div>
 <div class="text-right">
-<span class="text-label-sm text-outline block">Sarang Aktif</span>
-<strong class="text-on-surface font-title-md">140 Stup Lebah</strong>
+<span class="text-label-sm text-outline block">Harga</span>
+<strong class="text-on-surface font-title-md">Hubungi Penjual</strong>
 </div>
 </div>
 <div class="flex flex-col gap-1.5 pt-space-xs">
 <span class="font-label-sm text-label-sm text-secondary uppercase font-semibold">Produk Utama:</span>
 <div class="flex flex-wrap gap-1.5">
-<span class="bg-surface-container px-space-sm py-1 rounded-md text-on-surface font-label-sm text-label-sm">Madu Klanceng Murni 250ml</span>
-<span class="bg-surface-container px-space-sm py-1 rounded-md text-on-surface font-label-sm text-label-sm">Madu Randu Hutan</span>
-<span class="bg-surface-container px-space-sm py-1 rounded-md text-on-surface font-label-sm text-label-sm">Ekstrak Propolis Raw</span>
-<span class="bg-surface-container px-space-sm py-1 rounded-md text-on-surface font-label-sm text-label-sm">Sarang Madu Honeycomb</span>
+<span class="bg-surface-container px-space-sm py-1 rounded-md text-on-surface font-label-sm text-label-sm">Harmony Silver</span>
 </div>
 </div>
 </div>
 <div class="flex flex-col gap-space-xs pt-space-sm border-t border-surface-container-high/60">
-<a class="w-full py-2.5 px-space-md rounded-xl bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md flex items-center justify-center gap-space-xs transition-all shadow-[0_2px_8px_rgba(27,77,62,0.18)]" href="https://wa.me/6285228190334?text=Halo%20Bapak%20Dwi,%20saya%20ingin%20membeli%20Madu%20Klanceng%20Murni%20dari%20Padukuhan%20Jamburejo%20Sodo" rel="noopener noreferrer" target="_blank">
+<a class="w-full py-2.5 px-space-md rounded-xl bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md flex items-center justify-center gap-space-xs transition-all shadow-[0_2px_8px_rgba(27,77,62,0.18)]" href="https://wa.me/6289503400939?text=Halo,%20saya%20ingin%20memesan%20Harmony%20Silver%20dari%20Harmony%20Silver%20melalui%20Daftar%20UMKM%20Sodo." rel="noopener noreferrer" target="_blank">
 <span class="material-symbols-outlined text-[18px]">chat</span>
-<span>Hubungi Pemilik UMKM (WA)</span>
+<span>Hubungi via WhatsApp</span>
 </a>
-<button class="w-full py-2 px-space-md rounded-xl bg-surface-container-low hover:bg-surface-container text-primary font-label-md text-label-md flex items-center justify-center gap-space-xs transition-colors" type="button">
-<span>Lihat Semua Produk UMKM Ini</span>
+<a class="w-full py-2 px-space-md rounded-xl bg-surface-container-low hover:bg-surface-container text-primary font-label-md text-label-md flex items-center justify-center gap-space-xs transition-colors" href="katalog.html?q=Harmony%20Silver">
+<span>Lihat di Katalog UMKM</span>
 <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
-</button>
+</a>
 </div>
 </div>
 </article>
-<!-- CARD 5: Sentra Tempe & Keripik Mbak Sri -->
-<article class="umkm-card flex flex-col bg-surface-container-lowest rounded-2xl overflow-hidden shadow-[0_4px_20px_-2px_rgba(27,77,62,0.06)] hover:shadow-[0_12px_28px_-4px_rgba(27,77,62,0.12)] transition-all duration-300 group hover:-translate-y-1" data-kategori="Olahan Pangan" data-keywords="sukatmi mbak sri tempe keripik kedelai tambakrejo pangan kerupuk" data-padukuhan="Tambakrejo">
-<!-- Media Showcase -->
+<!-- CARD 5: Diy Acc Pengantin -->
+<article class="umkm-card flex flex-col bg-surface-container-lowest rounded-2xl overflow-hidden shadow-[0_4px_20px_-2px_rgba(27,77,62,0.06)] hover:shadow-[0_12px_28px_-4px_rgba(27,77,62,0.12)] transition-all duration-300 group hover:-translate-y-1" data-kategori="Kerajinan" data-keywords="diy acc pengantin aksesoris pengantin aksesoris pernikahan pelemgede" data-padukuhan="Pelemgede">
 <div class="relative w-full h-56 overflow-hidden bg-surface-container">
-<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Traditional artisan soy tempeh wrapped in teak leaves and crisp golden fried tempeh chips packaged neatly in clean bags on a rustic wooden table with natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBc5AUlrbonm_I7UbVIA9sh8W1SMV8oxBqBVH6aHdjHkl8aq9EdjSZvlu8kY_Gd2oJWW_Dium2PWuQsx9EbBwZLiDo_1BVByHRrI-YfHcs4MMCoLPbph33Shw-C2xyjoGYh8bCp_fn9eANAqoLRVCNeNvUtgc840WNHPrUGbIt06PVZ_cZbeENRWRJ8Pt5QrkA4Cd9qLChBN3aP4aWe9lSM4yXt50ic5f-9_1DlSPRC"/>
-<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/10 to-transparent"></div>
+<img class="umkm-card-img w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Produk Diy Acc Pengantin" src="assets/images/diyaccpengantin.png"/>
+<div class="umkm-img-fallback hidden absolute inset-0 flex-col items-center justify-center gap-1 text-on-surface-variant pb-10">
+<span class="material-symbols-outlined text-4xl">image_not_supported</span>
+<span class="font-label-sm text-label-sm">Foto produk belum tersedia</span>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/10 to-transparent pointer-events-none"></div>
 <div class="absolute top-space-sm left-space-sm flex flex-wrap gap-space-xs">
-<span class="px-space-sm py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-tertiary font-label-sm text-label-sm font-bold shadow-sm">Olahan Pangan</span>
-<span class="px-space-sm py-1 rounded-full bg-surface-container-highest text-on-surface font-label-sm text-label-sm shadow-sm flex items-center gap-1 font-semibold">
-<span class="material-symbols-outlined text-[14px]">soup_kitchen</span> Daun Jati Asli
-              </span>
+<span class="px-space-sm py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-secondary font-label-sm text-label-sm font-bold shadow-sm">Kerajinan</span>
 </div>
 <div class="absolute bottom-space-sm left-space-md right-space-md text-on-primary">
 <div class="flex items-center gap-space-xs font-label-sm text-label-sm text-secondary-fixed">
-<span class="material-symbols-outlined text-[16px]">person</span>
-<span>Ibu Sukatmi (Mbak Sri)</span>
+<span class="material-symbols-outlined text-[16px]">storefront</span>
+<span>Diy Acc Pengantin</span>
 </div>
-<h3 class="font-headline-sm text-headline-sm font-bold leading-tight">Sentra Tempe Mbak Sri</h3>
+<h3 class="font-headline-sm text-headline-sm font-bold leading-tight">Diy Acc Pengantin</h3>
 </div>
 </div>
-<!-- Card Body -->
 <div class="p-space-md flex flex-col flex-1 justify-between gap-space-md">
 <div class="flex flex-col gap-space-sm">
 <div class="flex items-start gap-space-xs font-body-sm text-body-sm text-on-surface-variant">
 <span class="material-symbols-outlined text-[18px] text-secondary shrink-0 mt-0.5">location_on</span>
-<span>Padukuhan Tambakrejo RT 01 / RW 04, Kalurahan Sodo</span>
+<span>Padukuhan Pelemgede</span>
 </div>
-<p class="font-body-md text-body-md text-on-surface leading-relaxed">Produksi tempe kedelai bungkus daun jati tradisional beraroma khas wangi alami, serta keripik tempe sagu bumbu ketumbar super renyah tanpa bahan pengawet sintetik.</p>
+<p class="font-body-md text-body-md text-on-surface leading-relaxed">Menyediakan berbagai aksesoris pengantin untuk melengkapi kebutuhan dan penampilan pada acara pernikahan.</p>
 <div class="bg-surface-container-low p-space-sm rounded-xl flex items-center justify-between text-on-surface-variant font-body-sm">
 <div>
-<span class="text-label-sm text-outline block">Produksi Harian</span>
-<strong class="text-primary font-title-md">400 Bungkus Tempe</strong>
+<span class="text-label-sm text-outline block">Kategori</span>
+<strong class="text-primary font-title-md">Kerajinan</strong>
 </div>
 <div class="text-right">
-<span class="text-label-sm text-outline block">Status Izin</span>
-<strong class="text-on-surface font-title-md">NIB &amp; P-IRT Dinas</strong>
+<span class="text-label-sm text-outline block">Harga</span>
+<strong class="text-on-surface font-title-md">Hubungi Penjual</strong>
 </div>
 </div>
 <div class="flex flex-col gap-1.5 pt-space-xs">
 <span class="font-label-sm text-label-sm text-secondary uppercase font-semibold">Produk Utama:</span>
 <div class="flex flex-wrap gap-1.5">
-<span class="bg-surface-container px-space-sm py-1 rounded-md text-on-surface font-label-sm text-label-sm">Tempe Daun Jati Sodo</span>
-<span class="bg-surface-container px-space-sm py-1 rounded-md text-on-surface font-label-sm text-label-sm">Keripik Tempe Ketumbar</span>
-<span class="bg-surface-container px-space-sm py-1 rounded-md text-on-surface font-label-sm text-label-sm">Keripik Singkong Balado</span>
-<span class="bg-surface-container px-space-sm py-1 rounded-md text-on-surface font-label-sm text-label-sm">Peyek Kacang Gurih</span>
+<span class="bg-surface-container px-space-sm py-1 rounded-md text-on-surface font-label-sm text-label-sm">Diy Acc Pengantin</span>
 </div>
 </div>
 </div>
 <div class="flex flex-col gap-space-xs pt-space-sm border-t border-surface-container-high/60">
-<a class="w-full py-2.5 px-space-md rounded-xl bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md flex items-center justify-center gap-space-xs transition-all shadow-[0_2px_8px_rgba(27,77,62,0.18)]" href="https://wa.me/6281904561230?text=Halo%20Mbak%20Sri,%20saya%20ingin%20memesan%20Tempe%20dan%20Keripik%20khas%20Tambakrejo%20Sodo" rel="noopener noreferrer" target="_blank">
+<a class="w-full py-2.5 px-space-md rounded-xl bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md flex items-center justify-center gap-space-xs transition-all shadow-[0_2px_8px_rgba(27,77,62,0.18)]" href="https://wa.me/6289503400939?text=Halo,%20saya%20ingin%20memesan%20Diy%20Acc%20Pengantin%20dari%20Diy%20Acc%20Pengantin%20melalui%20Daftar%20UMKM%20Sodo." rel="noopener noreferrer" target="_blank">
 <span class="material-symbols-outlined text-[18px]">chat</span>
-<span>Hubungi Pemilik UMKM (WA)</span>
+<span>Hubungi via WhatsApp</span>
 </a>
-<button class="w-full py-2 px-space-md rounded-xl bg-surface-container-low hover:bg-surface-container text-primary font-label-md text-label-md flex items-center justify-center gap-space-xs transition-colors" type="button">
-<span>Lihat Semua Produk UMKM Ini</span>
+<a class="w-full py-2 px-space-md rounded-xl bg-surface-container-low hover:bg-surface-container text-primary font-label-md text-label-md flex items-center justify-center gap-space-xs transition-colors" href="katalog.html?q=Diy%20Acc%20Pengantin">
+<span>Lihat di Katalog UMKM</span>
 <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
-</button>
+</a>
 </div>
 </div>
 </article>
-<!-- CARD 6: Minyak Kelapa Murni & VCO Al-Barokah -->
-<article class="umkm-card flex flex-col bg-surface-container-lowest rounded-2xl overflow-hidden shadow-[0_4px_20px_-2px_rgba(27,77,62,0.06)] hover:shadow-[0_12px_28px_-4px_rgba(27,77,62,0.12)] transition-all duration-300 group hover:-translate-y-1" data-kategori="Olahan Pangan" data-keywords="haji subandi vco al barokah minyak kelapa murni kelentik pelem paliyan" data-padukuhan="Pelem">
-<!-- Media Showcase -->
+<!-- CARD 6: Sukamto Aksesoris -->
+<article class="umkm-card flex flex-col bg-surface-container-lowest rounded-2xl overflow-hidden shadow-[0_4px_20px_-2px_rgba(27,77,62,0.06)] hover:shadow-[0_12px_28px_-4px_rgba(27,77,62,0.12)] transition-all duration-300 group hover:-translate-y-1" data-kategori="Kerajinan Aksesoris" data-keywords="sukamto aksesoris aksesoris kerajinan pelemgede" data-padukuhan="Pelemgede">
 <div class="relative w-full h-56 overflow-hidden bg-surface-container">
-<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Crystal clear Virgin Coconut Oil VCO in dropper bottle and golden handmade traditional coconut cooking oil with fresh coconuts in a clean workshop Paliyan Yogyakarta" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAaVrZyWURWaUPaaCpWENGGUZyIhBGTPG4TLvIkPJcD4rMDvYLfHYuDnNUy5lwJkbzycWoc4NqdR-0tsa8p5U19Jlnh5IetJMIlZ4WVrROLX-qe9NnkLNyO9uz6h0sQK8AzEAYWOJ_DD1abl2Kf0ICoxbijoEiEutTNowDgEGcd62jrEh_O9Miga1oV5Cd1-VmWGyRBykRRZhDL4jVDwPU8RGccLYUyUCJNVm5PCHZC"/>
-<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/10 to-transparent"></div>
+<img class="umkm-card-img w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Produk Sukamto Aksesoris" src="assets/images/sukamtoaksesoris.png"/>
+<div class="umkm-img-fallback hidden absolute inset-0 flex-col items-center justify-center gap-1 text-on-surface-variant pb-10">
+<span class="material-symbols-outlined text-4xl">image_not_supported</span>
+<span class="font-label-sm text-label-sm">Foto produk belum tersedia</span>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/10 to-transparent pointer-events-none"></div>
 <div class="absolute top-space-sm left-space-sm flex flex-wrap gap-space-xs">
-<span class="px-space-sm py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-primary font-label-sm text-label-sm font-bold shadow-sm">Minyak Kelapa &amp; VCO</span>
-<span class="px-space-sm py-1 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm shadow-sm flex items-center gap-1 font-semibold">
-<span class="material-symbols-outlined text-[14px]">health_and_safety</span> Cold-Pressed
-              </span>
+<span class="px-space-sm py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-secondary font-label-sm text-label-sm font-bold shadow-sm">Aksesoris</span>
 </div>
 <div class="absolute bottom-space-sm left-space-md right-space-md text-on-primary">
 <div class="flex items-center gap-space-xs font-label-sm text-label-sm text-secondary-fixed">
-<span class="material-symbols-outlined text-[16px]">person</span>
-<span>Bapak H. Subandi</span>
+<span class="material-symbols-outlined text-[16px]">storefront</span>
+<span>Sukamto Aksesoris</span>
 </div>
-<h3 class="font-headline-sm text-headline-sm font-bold leading-tight">VCO Murni Al-Barokah Pelem</h3>
+<h3 class="font-headline-sm text-headline-sm font-bold leading-tight">Sukamto Aksesoris</h3>
 </div>
 </div>
-<!-- Card Body -->
 <div class="p-space-md flex flex-col flex-1 justify-between gap-space-md">
 <div class="flex flex-col gap-space-sm">
 <div class="flex items-start gap-space-xs font-body-sm text-body-sm text-on-surface-variant">
 <span class="material-symbols-outlined text-[18px] text-secondary shrink-0 mt-0.5">location_on</span>
-<span>Padukuhan Pelem RT 04 / RW 03, Kalurahan Sodo</span>
+<span>Padukuhan Pelemgede</span>
 </div>
-<p class="font-body-md text-body-md text-on-surface leading-relaxed">Pemanfaatan kelapa lokal pohon karst Gunungkidul diolah dengan metode perasan dingin tanpa pemanasan kimia (Cold-Pressed VCO) serta minyak kelentik tradisional gurih untuk kuliner sehat.</p>
+<p class="font-body-md text-body-md text-on-surface leading-relaxed">Beragam produk aksesoris dengan pilihan model dan desain yang menarik.</p>
 <div class="bg-surface-container-low p-space-sm rounded-xl flex items-center justify-between text-on-surface-variant font-body-sm">
 <div>
-<span class="text-label-sm text-outline block">Standar Kualitas</span>
-<strong class="text-primary font-title-md">Food &amp; Cosmetic Grade</strong>
+<span class="text-label-sm text-outline block">Kategori</span>
+<strong class="text-primary font-title-md">Aksesoris</strong>
 </div>
 <div class="text-right">
-<span class="text-label-sm text-outline block">Kapasitas Produksi</span>
-<strong class="text-on-surface font-title-md">250 Liter / Bulan</strong>
+<span class="text-label-sm text-outline block">Harga</span>
+<strong class="text-on-surface font-title-md">Hubungi Penjual</strong>
 </div>
 </div>
 <div class="flex flex-col gap-1.5 pt-space-xs">
 <span class="font-label-sm text-label-sm text-secondary uppercase font-semibold">Produk Utama:</span>
 <div class="flex flex-wrap gap-1.5">
-<span class="bg-surface-container px-space-sm py-1 rounded-md text-on-surface font-label-sm text-label-sm">Virgin Coconut Oil (VCO) 250ml</span>
-<span class="bg-surface-container px-space-sm py-1 rounded-md text-on-surface font-label-sm text-label-sm">Minyak Kelentik Tradisional</span>
-<span class="bg-surface-container px-space-sm py-1 rounded-md text-on-surface font-label-sm text-label-sm">Sabun Mandi VCO Kelapa</span>
-<span class="bg-surface-container px-space-sm py-1 rounded-md text-on-surface font-label-sm text-label-sm">Blondo Gurih (Galendo)</span>
+<span class="bg-surface-container px-space-sm py-1 rounded-md text-on-surface font-label-sm text-label-sm">Sukamto Aksesoris</span>
 </div>
 </div>
 </div>
 <div class="flex flex-col gap-space-xs pt-space-sm border-t border-surface-container-high/60">
-<a class="w-full py-2.5 px-space-md rounded-xl bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md flex items-center justify-center gap-space-xs transition-all shadow-[0_2px_8px_rgba(27,77,62,0.18)]" href="https://wa.me/6281299887766?text=Halo%20Bapak%20H.%20Subandi,%20saya%20ingin%20membeli%20VCO%20Al-Barokah%20Padukuhan%20Pelem%20Sodo" rel="noopener noreferrer" target="_blank">
+<a class="w-full py-2.5 px-space-md rounded-xl bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md flex items-center justify-center gap-space-xs transition-all shadow-[0_2px_8px_rgba(27,77,62,0.18)]" href="https://wa.me/6289503400939?text=Halo,%20saya%20ingin%20memesan%20Sukamto%20Aksesoris%20dari%20Sukamto%20Aksesoris%20melalui%20Daftar%20UMKM%20Sodo." rel="noopener noreferrer" target="_blank">
 <span class="material-symbols-outlined text-[18px]">chat</span>
-<span>Hubungi Pemilik UMKM (WA)</span>
+<span>Hubungi via WhatsApp</span>
 </a>
-<button class="w-full py-2 px-space-md rounded-xl bg-surface-container-low hover:bg-surface-container text-primary font-label-md text-label-md flex items-center justify-center gap-space-xs transition-colors" type="button">
-<span>Lihat Semua Produk UMKM Ini</span>
+<a class="w-full py-2 px-space-md rounded-xl bg-surface-container-low hover:bg-surface-container text-primary font-label-md text-label-md flex items-center justify-center gap-space-xs transition-colors" href="katalog.html?q=Sukamto%20Aksesoris">
+<span>Lihat di Katalog UMKM</span>
 <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
-</button>
+</a>
+</div>
+</div>
+</article>
+<!-- CARD 7: Kerajinan Kayu Jati dan Mahoni -->
+<article class="umkm-card flex flex-col bg-surface-container-lowest rounded-2xl overflow-hidden shadow-[0_4px_20px_-2px_rgba(27,77,62,0.06)] hover:shadow-[0_12px_28px_-4px_rgba(27,77,62,0.12)] transition-all duration-300 group hover:-translate-y-1" data-kategori="Kerajinan" data-keywords="kerajinan kayu jati mahoni bapak ngatirin rt 4 mebel furnitur kayu sidorejo" data-padukuhan="Sidorejo">
+<div class="relative w-full h-56 overflow-hidden bg-surface-container">
+<img class="umkm-card-img w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Kerajinan kayu jati dan mahoni Bapak Ngatirin" src="assets/images/kerajinankayu.png"/>
+<div class="umkm-img-fallback hidden absolute inset-0 flex-col items-center justify-center gap-1 text-on-surface-variant pb-10">
+<span class="material-symbols-outlined text-4xl">image_not_supported</span>
+<span class="font-label-sm text-label-sm">Foto produk belum tersedia</span>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/10 to-transparent pointer-events-none"></div>
+<div class="absolute top-space-sm left-space-sm flex flex-wrap gap-space-xs">
+<span class="px-space-sm py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-primary font-label-sm text-label-sm font-bold shadow-sm">Kerajinan</span>
+</div>
+<div class="absolute bottom-space-sm left-space-md right-space-md text-on-primary">
+<div class="flex items-center gap-space-xs font-label-sm text-label-sm text-secondary-fixed">
+<span class="material-symbols-outlined text-[16px]">person</span>
+<span>Bapak Ngatirin</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-bold leading-tight">Kerajinan Kayu Jati dan Mahoni</h3>
+</div>
+</div>
+<div class="p-space-md flex flex-col flex-1 justify-between gap-space-md">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-start gap-space-xs font-body-sm text-body-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px] text-secondary shrink-0 mt-0.5">location_on</span>
+<span>Padukuhan Sidorejo</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface leading-relaxed">Kerajinan berbahan kayu jati dan mahoni yang diolah menjadi berbagai produk kerajinan kayu.</p>
+<div class="bg-surface-container-low p-space-sm rounded-xl flex items-center justify-between text-on-surface-variant font-body-sm">
+<div>
+<span class="text-label-sm text-outline block">Kategori</span>
+<strong class="text-primary font-title-md">Kerajinan</strong>
+</div>
+<div class="text-right">
+<span class="text-label-sm text-outline block">Harga</span>
+<strong class="text-on-surface font-title-md">Hubungi Penjual</strong>
+</div>
+</div>
+<div class="flex flex-col gap-1.5 pt-space-xs">
+<span class="font-label-sm text-label-sm text-secondary uppercase font-semibold">Produk Utama:</span>
+<div class="flex flex-wrap gap-1.5">
+<span class="bg-surface-container px-space-sm py-1 rounded-md text-on-surface font-label-sm text-label-sm">Kerajinan Kayu Jati dan Mahoni</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-space-xs pt-space-sm border-t border-surface-container-high/60">
+<a class="w-full py-2.5 px-space-md rounded-xl bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md flex items-center justify-center gap-space-xs transition-all shadow-[0_2px_8px_rgba(27,77,62,0.18)]" href="https://wa.me/6289503400939?text=Halo,%20saya%20ingin%20memesan%20Kerajinan%20Kayu%20Jati%20dan%20Mahoni%20dari%20Bapak%20Ngatirin%20melalui%20Daftar%20UMKM%20Sodo." rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+<span>Hubungi via WhatsApp</span>
+</a>
+<a class="w-full py-2 px-space-md rounded-xl bg-surface-container-low hover:bg-surface-container text-primary font-label-md text-label-md flex items-center justify-center gap-space-xs transition-colors" href="katalog.html?q=Kerajinan%20Kayu%20Jati%20dan%20Mahoni">
+<span>Lihat di Katalog UMKM</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+<!-- CARD 8: Kerajinan dari Ban Bekas -->
+<article class="umkm-card flex flex-col bg-surface-container-lowest rounded-2xl overflow-hidden shadow-[0_4px_20px_-2px_rgba(27,77,62,0.06)] hover:shadow-[0_12px_28px_-4px_rgba(27,77,62,0.12)] transition-all duration-300 group hover:-translate-y-1" data-kategori="Kerajinan" data-keywords="kerajinan ban bekas daur ulang produk kreatif sidorejo sodo" data-padukuhan="Sidorejo">
+<div class="relative w-full h-56 overflow-hidden bg-surface-container">
+<img class="umkm-card-img w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Kerajinan dari ban bekas UMKM Kalurahan Sodo" src="assets/images/banbekas.png"/>
+<div class="umkm-img-fallback hidden absolute inset-0 flex-col items-center justify-center gap-1 text-on-surface-variant pb-10">
+<span class="material-symbols-outlined text-4xl">image_not_supported</span>
+<span class="font-label-sm text-label-sm">Foto produk belum tersedia</span>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/10 to-transparent pointer-events-none"></div>
+<div class="absolute top-space-sm left-space-sm flex flex-wrap gap-space-xs">
+<span class="px-space-sm py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-primary font-label-sm text-label-sm font-bold shadow-sm">Kerajinan</span>
+</div>
+<div class="absolute bottom-space-sm left-space-md right-space-md text-on-primary">
+<div class="flex items-center gap-space-xs font-label-sm text-label-sm text-secondary-fixed">
+<span class="material-symbols-outlined text-[16px]">storefront</span>
+<span>UMKM Kerajinan Ban Bekas Sodo</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-bold leading-tight">Kerajinan dari Ban Bekas</h3>
+</div>
+</div>
+<div class="p-space-md flex flex-col flex-1 justify-between gap-space-md">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-start gap-space-xs font-body-sm text-body-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px] text-secondary shrink-0 mt-0.5">location_on</span>
+<span>Padukuhan Sidorejo</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface leading-relaxed">Produk kerajinan kreatif berbahan dasar ban bekas yang diolah kembali menjadi barang bernilai guna dan memiliki nilai ekonomi.</p>
+<div class="bg-surface-container-low p-space-sm rounded-xl flex items-center justify-between text-on-surface-variant font-body-sm">
+<div>
+<span class="text-label-sm text-outline block">Kategori</span>
+<strong class="text-primary font-title-md">Kerajinan</strong>
+</div>
+<div class="text-right">
+<span class="text-label-sm text-outline block">Harga</span>
+<strong class="text-on-surface font-title-md">Hubungi Penjual</strong>
+</div>
+</div>
+<div class="flex flex-col gap-1.5 pt-space-xs">
+<span class="font-label-sm text-label-sm text-secondary uppercase font-semibold">Produk Utama:</span>
+<div class="flex flex-wrap gap-1.5">
+<span class="bg-surface-container px-space-sm py-1 rounded-md text-on-surface font-label-sm text-label-sm">Kerajinan dari Ban Bekas</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-space-xs pt-space-sm border-t border-surface-container-high/60">
+<a class="w-full py-2.5 px-space-md rounded-xl bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md flex items-center justify-center gap-space-xs transition-all shadow-[0_2px_8px_rgba(27,77,62,0.18)]" href="https://wa.me/6289503400939?text=Halo,%20saya%20ingin%20memesan%20Kerajinan%20dari%20Ban%20Bekas%20dari%20UMKM%20Kerajinan%20Ban%20Bekas%20Sodo%20melalui%20Daftar%20UMKM%20Sodo." rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+<span>Hubungi via WhatsApp</span>
+</a>
+<a class="w-full py-2 px-space-md rounded-xl bg-surface-container-low hover:bg-surface-container text-primary font-label-md text-label-md flex items-center justify-center gap-space-xs transition-colors" href="katalog.html?q=Kerajinan%20dari%20Ban%20Bekas">
+<span>Lihat di Katalog UMKM</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+<!-- CARD 9: Rambak Kulit Karya Mandiri -->
+<article class="umkm-card flex flex-col bg-surface-container-lowest rounded-2xl overflow-hidden shadow-[0_4px_20px_-2px_rgba(27,77,62,0.06)] hover:shadow-[0_12px_28px_-4px_rgba(27,77,62,0.12)] transition-all duration-300 group hover:-translate-y-1" data-kategori="Kuliner" data-keywords="rambak kulit karya mandiri kuliner kerupuk kulit" data-padukuhan="Belum Dikonfirmasi">
+<div class="relative w-full h-56 overflow-hidden bg-surface-container">
+<img class="umkm-card-img w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Rambak Kulit Karya Mandiri" src="assets/images/rambakkulit.png"/>
+<div class="umkm-img-fallback hidden absolute inset-0 flex-col items-center justify-center gap-1 text-on-surface-variant pb-10">
+<span class="material-symbols-outlined text-4xl">image_not_supported</span>
+<span class="font-label-sm text-label-sm">Foto produk belum tersedia</span>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/10 to-transparent pointer-events-none"></div>
+<div class="absolute top-space-sm left-space-sm flex flex-wrap gap-space-xs">
+<span class="px-space-sm py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-tertiary font-label-sm text-label-sm font-bold shadow-sm">Kuliner</span>
+</div>
+<div class="absolute bottom-space-sm left-space-md right-space-md text-on-primary">
+<div class="flex items-center gap-space-xs font-label-sm text-label-sm text-secondary-fixed">
+<span class="material-symbols-outlined text-[16px]">storefront</span>
+<span>Rambak Kulit Karya Mandiri</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-bold leading-tight">Rambak Kulit Karya Mandiri</h3>
+</div>
+</div>
+<div class="p-space-md flex flex-col flex-1 justify-between gap-space-md">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-start gap-space-xs font-body-sm text-body-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px] text-secondary shrink-0 mt-0.5">location_on</span>
+<span>Lokasi belum dikonfirmasi</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface leading-relaxed">Produk olahan rambak kulit dari Karya Mandiri yang menjadi salah satu pilihan camilan.</p>
+<div class="bg-surface-container-low p-space-sm rounded-xl flex items-center justify-between text-on-surface-variant font-body-sm">
+<div>
+<span class="text-label-sm text-outline block">Kategori</span>
+<strong class="text-primary font-title-md">Kuliner</strong>
+</div>
+<div class="text-right">
+<span class="text-label-sm text-outline block">Harga</span>
+<strong class="text-on-surface font-title-md">Hubungi Penjual</strong>
+</div>
+</div>
+<div class="flex flex-col gap-1.5 pt-space-xs">
+<span class="font-label-sm text-label-sm text-secondary uppercase font-semibold">Produk Utama:</span>
+<div class="flex flex-wrap gap-1.5">
+<span class="bg-surface-container px-space-sm py-1 rounded-md text-on-surface font-label-sm text-label-sm">Rambak Kulit Karya Mandiri</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-space-xs pt-space-sm border-t border-surface-container-high/60">
+<a class="w-full py-2.5 px-space-md rounded-xl bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md flex items-center justify-center gap-space-xs transition-all shadow-[0_2px_8px_rgba(27,77,62,0.18)]" href="https://wa.me/6289503400939?text=Halo,%20saya%20ingin%20memesan%20Rambak%20Kulit%20Karya%20Mandiri%20dari%20Rambak%20Kulit%20Karya%20Mandiri%20melalui%20Daftar%20UMKM%20Sodo." rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+<span>Hubungi via WhatsApp</span>
+</a>
+<a class="w-full py-2 px-space-md rounded-xl bg-surface-container-low hover:bg-surface-container text-primary font-label-md text-label-md flex items-center justify-center gap-space-xs transition-colors" href="katalog.html?q=Rambak%20Kulit%20Karya%20Mandiri">
+<span>Lihat di Katalog UMKM</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
 </div>
 </div>
 </article>
@@ -587,45 +723,45 @@
 <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">Seluruh nomor kontak dan identitas pemilik usaha di etalase ini telah diverifikasi langsung oleh Tim KKN Universitas Duta Bangsa Surakarta bersama Pamong Kalurahan Sodo. Pembeli dan reseller dapat memesan langsung ke tempat produksi warga.</p>
 <!-- Padukuhan Progress Bars -->
 <div class="flex flex-col gap-space-sm pt-space-xs">
-<!-- Sodo -->
+<!-- Pelemgede -->
 <div>
 <div class="flex justify-between font-label-md text-label-md text-on-surface mb-1">
-<span>Padukuhan Sodo (Sentra Perak &amp; Tiwul)</span>
-<span class="font-bold text-primary">14 UMKM (29%)</span>
+<span>Padukuhan Pelemgede (Perak &amp; Aksesoris)</span>
+<span class="font-bold text-primary">3 UMKM (33%)</span>
 </div>
 <div class="w-full h-2.5 rounded-full bg-surface-container-highest overflow-hidden">
-<div class="h-full bg-primary rounded-full" style="width: 29%"></div>
+<div class="h-full bg-primary rounded-full" style="width: 33%"></div>
 </div>
 </div>
-<!-- Grogol -->
+<!-- Sidorejo -->
 <div>
 <div class="flex justify-between font-label-md text-label-md text-on-surface mb-1">
-<span>Padukuhan Grogol (Sentra Anyaman Bambu &amp; Besek)</span>
-<span class="font-bold text-secondary">11 UMKM (23%)</span>
+<span>Padukuhan Sidorejo (Kerajinan Kayu &amp; Ban Bekas)</span>
+<span class="font-bold text-secondary">2 UMKM (22%)</span>
 </div>
 <div class="w-full h-2.5 rounded-full bg-surface-container-highest overflow-hidden">
-<div class="h-full bg-secondary rounded-full" style="width: 23%"></div>
+<div class="h-full bg-secondary rounded-full" style="width: 22%"></div>
 </div>
 </div>
-<!-- Jamburejo -->
+<!-- Selorejo -->
 <div>
 <div class="flex justify-between font-label-md text-label-md text-on-surface mb-1">
-<span>Padukuhan Jamburejo (Sentra Madu Klanceng &amp; Tani)</span>
-<span class="font-bold text-primary-container">9 UMKM (19%)</span>
+<span>Padukuhan Selorejo (Perak &amp; Sangkar Burung)</span>
+<span class="font-bold text-primary-container">2 UMKM (22%)</span>
 </div>
 <div class="w-full h-2.5 rounded-full bg-surface-container-highest overflow-hidden">
-<div class="h-full bg-primary-container rounded-full" style="width: 19%"></div>
+<div class="h-full bg-primary-container rounded-full" style="width: 22%"></div>
 </div>
 </div>
-<!-- Tambakrejo & Pelem -->
+<!-- Tambakrejo & Belum Dikonfirmasi -->
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm pt-space-xs">
 <div class="p-space-sm bg-surface-container-lowest rounded-xl">
 <span class="font-label-sm text-outline block">Padukuhan Tambakrejo</span>
-<strong class="font-title-md text-primary">8 UMKM Olahan Pangan</strong>
+<strong class="font-title-md text-primary">1 UMKM Kerajinan</strong>
 </div>
 <div class="p-space-sm bg-surface-container-lowest rounded-xl">
-<span class="font-label-sm text-outline block">Padukuhan Pelem</span>
-<strong class="font-title-md text-secondary">6 UMKM VCO &amp; Serat</strong>
+<span class="font-label-sm text-outline block">Lokasi Belum Dikonfirmasi</span>
+<strong class="font-title-md text-secondary">1 UMKM Kuliner</strong>
 </div>
 </div>
 </div>

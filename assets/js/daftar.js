@@ -1,9 +1,11 @@
-﻿document.addEventListener('DOMContentLoaded', function() {
+document.addEventListener('DOMContentLoaded', function() {
   const searchInput = document.getElementById('searchInput');
   const padukuhanButtons = document.querySelectorAll('.filter-padukuhan');
   const kategoriButtons = document.querySelectorAll('.filter-cat');
   const sortSelect = document.getElementById('sortSelect');
+  const umkmGrid = document.getElementById('umkmGrid');
   const cards = Array.from(document.querySelectorAll('.umkm-card'));
+  const defaultOrder = cards.slice();
   const visibleCount = document.getElementById('visibleCount');
   const noResultsState = document.getElementById('noResultsState');
   const resetFilterBtn = document.getElementById('resetFilterBtn');
@@ -11,6 +13,23 @@
   let currentPadukuhan = 'all';
   let currentKategori = 'all';
   let currentQuery = '';
+  let currentSort = 'default';
+
+  cards.forEach(function(card) {
+    const img = card.querySelector('.umkm-card-img');
+    const fallback = card.querySelector('.umkm-img-fallback');
+    if (img && fallback) {
+      function showFallback() {
+        img.classList.add('hidden');
+        fallback.classList.remove('hidden');
+        fallback.classList.add('flex');
+      }
+      img.addEventListener('error', showFallback, { once: true });
+      if (img.complete && img.naturalWidth === 0) {
+        showFallback();
+      }
+    }
+  });
 
   function filterAndSortCards() {
     let matchedCards = [];
@@ -19,10 +38,12 @@
       const padukuhan = card.getAttribute('data-padukuhan') || '';
       const kategori = card.getAttribute('data-kategori') || '';
       const keywords = card.getAttribute('data-keywords') || '';
+      const titleText = (card.querySelector('h3') ? card.querySelector('h3').textContent : '');
 
       const matchPadukuhan = (currentPadukuhan === 'all') || (padukuhan.toLowerCase() === currentPadukuhan.toLowerCase());
       const matchKategori = (currentKategori === 'all') || (kategori.toLowerCase().indexOf(currentKategori.toLowerCase()) !== -1);
-      const matchQuery = !currentQuery || keywords.toLowerCase().indexOf(currentQuery.toLowerCase()) !== -1;
+      const q = currentQuery.toLowerCase();
+      const matchQuery = !q || keywords.toLowerCase().indexOf(q) !== -1 || titleText.toLowerCase().indexOf(q) !== -1 || padukuhan.toLowerCase().indexOf(q) !== -1;
 
       if (matchPadukuhan && matchKategori && matchQuery) {
         card.classList.remove('hidden');
@@ -31,6 +52,30 @@
         card.classList.add('hidden');
       }
     });
+
+    if (currentSort === 'nama') {
+      matchedCards.sort(function(a, b) {
+        const nameA = (a.querySelector('h3') ? a.querySelector('h3').textContent.trim() : '');
+        const nameB = (b.querySelector('h3') ? b.querySelector('h3').textContent.trim() : '');
+        return nameA.localeCompare(nameB, 'id');
+      });
+    } else if (currentSort === 'padukuhan') {
+      matchedCards.sort(function(a, b) {
+        const padA = a.getAttribute('data-padukuhan') || '';
+        const padB = b.getAttribute('data-padukuhan') || '';
+        return padA.localeCompare(padB, 'id');
+      });
+    } else {
+      matchedCards.sort(function(a, b) {
+        return defaultOrder.indexOf(a) - defaultOrder.indexOf(b);
+      });
+    }
+
+    if (umkmGrid) {
+      matchedCards.forEach(function(card) {
+        umkmGrid.appendChild(card);
+      });
+    }
 
     if (visibleCount) visibleCount.textContent = matchedCards.length;
 
@@ -71,6 +116,13 @@
     });
   });
 
+  if (sortSelect) {
+    sortSelect.addEventListener('change', function(e) {
+      currentSort = e.target.value;
+      filterAndSortCards();
+    });
+  }
+
   if (searchInput) {
     searchInput.addEventListener('input', function(e) {
       currentQuery = e.target.value.trim();
@@ -81,9 +133,11 @@
   if (resetFilterBtn) {
     resetFilterBtn.addEventListener('click', function() {
       if (searchInput) searchInput.value = '';
+      if (sortSelect) sortSelect.value = 'default';
       currentQuery = '';
       currentPadukuhan = 'all';
       currentKategori = 'all';
+      currentSort = 'default';
 
       padukuhanButtons.forEach(function(b, idx) {
         if (idx === 0) {
